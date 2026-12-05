@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Aspak Bodrum | Otel tekstili için endüstriyel çamaşırhane</title>
+<meta name="description" content="Bodrum'da otel, butik otel ve apartlar için endüstriyel yıkama, kurutma, ütüleme ve katlama. Planlı toplama ve teslim." />
+<style>body { margin: 0; }</style>
+</head>
+<body>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..900&amp;display=swap" rel="stylesheet" />
+<style>
+#ust {
+  --navy: #072635;
+  --green: #00CC99;
+  --green-t: #007A5C;
+  --blue: #3366FF;
+  --blue-t: #2952CC;
+  --tint: #EEF3F5;
+  --line: rgba(7, 38, 53, 0.16);
+  --mute: #4B626D;
+  --onnavy: #C9D6DC;
+  --draft: #B23A2B;
+  --sans: Inter, "Helvetica Neue", Arial, sans-serif;
+  --pad: clamp(72px, 9vw, 140px);
+}
+#ust *, #ust *::before, #ust *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-behavior: smooth; }
+#ust {
+  position: relative;
+  background: #FFFFFF;
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  overflow-x: clip;
+}
+#ust :where(h1, h2, h3, h4, p, dl, dt, dd, ol, ul, li, figure, form, label, span, a, summary, button, input, select) { font-family: inherit; color: inherit; text-transform: none; font-style: normal; text-shadow: none; }
+#ust :where(h1, h2, h3, p, dl, dd, ol, ul, figure) { margin: 0; padding: 0; }
+#ust :where(li) { margin: 0; }
+#ust :where(ol, ul) { padding: 0; list-style: none; }
+#ust :where(img) { display: block; max-width: 100%; height: auto; }
+#ust :where(a) { color: inherit; text-decoration: none; }
+#ust :focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+#ust .skip { position: absolute; left: 16px; top: -64px; z-index: 50; padding: 10px 16px; background: #FFFFFF; color: var(--navy); border: 1px solid var(--navy); font-size: 14px; line-height: 20px; }
+#ust .skip:focus { top: 8px; }
+#ust .wrap { max-width: 1440px; margin: 0 auto; padding: 0 20px; }
+#ust .sec { padding: var(--pad) 0; }
+#ust .tintbg { background: var(--tint); }
+#ust .eyebrow { margin-bottom: 14px; font-size: 14px; line-height: 20px; font-weight: 500; }
+#ust .h2 { font-size: clamp(30px, 3.3vw, 48px); line-height: 1.2; font-weight: 600; letter-spacing: -0.05em; text-wrap: balance; }
+#ust .sec-head { max-width: 860px; }
+#ust .sec-p { max-width: 560px; margin-top: 20px; font-size: 16px; line-height: 24px; }
+#ust .todo { font-size: 13px; line-height: 20px; font-weight: 600; letter-spacing: 0; color: var(--draft); border-bottom: 1px dotted var(--draft); }
+#ust .pill { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 54px; padding: 0 30px; border: 1px solid transparent; border-radius: 9999px; font-family: var(--sans); font-size: 14px; line-height: 20px; font-weight: 600; letter-spacing: -0.02em; text-align: center; cursor: pointer; transition: background-color .2s, border-color .2s, color .2s; }
+#ust .pill-blue { background: var(--blue); color: #FFFFFF; }
+#ust .pill-blue:hover { background: var(--blue-t); }
+#ust .pill-ghost { border-color: rgba(255, 255, 255, 0.32); color: #FFFFFF; }
+#ust .pill-ghost:hover { background: rgba(255, 255, 255, 0.12); }
+#ust .pill-white { background: #FFFFFF; color: var(--navy); }
+#ust .pill-white:hover { background: var(--tint); }
+#ust .pill-navy { background: var(--navy); color: #FFFFFF; }
+#ust .pill-navy:hover { background: #0E3B52; }
+#ust .pill-line { border-color: rgba(7, 38, 53, 0.4); color: var(--navy); }
+#ust .pill-line:hover { background: rgba(7, 38, 53, 0.08); }
+#ust .pill-s { min-height: 40px; padding: 0 24px; }
+#ust .round { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 54px; height: 54px; border-radius: 50%; background: var(--green); color: var(--navy); transition: transform .2s; }
+#ust .round-s { width: 40px; height: 40px; }
+#ust a:hover > .round, #ust a.round:hover { transform: translateX(4px); }
+#ust .ic { fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+#ust .hdr { position: fixed; left: 0; right: 0; top: var(--wp-admin--admin-bar--height, 0px); z-index: 999; color: #FFFFFF; transition: background-color .35s, box-shadow .35s; }
+#ust .hdr.solid { background: rgba(7, 38, 53, 0.97); box-shadow: 0 1px 0 rgba(255, 255, 255, 0.08); }
+#ust .hdr-in { display: flex; align-items: center; gap: 44px; height: 100px; transition: height .35s; }
+#ust .hdr.solid .hdr-in { height: 76px; }
+#ust [id] { scroll-margin-top: 88px; }
+#ust .logo svg { display: block; width: 149px; height: 52px; }
+#ust .nav { display: flex; gap: 30px; margin-right: auto; }
+#ust .nav a { font-size: 14px; line-height: 20px; font-weight: 600; color: #EEF3F5; transition: color .2s; }
+#ust .nav a:hover { color: var(--green); }
+#ust .hdr-r { display: flex; align-items: center; gap: 10px; }
+#ust .lang { margin-right: 14px; font-size: 14px; line-height: 20px; font-weight: 600; color: #EEF3F5; }
+#ust .lang span { color: var(--green); }
+#ust .lang i { margin: 0 6px; font-style: normal; opacity: .5; }
+#ust .mnav { display: none; position: relative; }
+#ust .mnav summary { display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border: 1px solid rgba(255, 255, 255, 0.4); border-radius: 50%; color: #FFFFFF; cursor: pointer; list-style: none; }
+#ust .mnav summary::-webkit-details-marker { display: none; }
+#ust .mnav-p { position: absolute; right: 0; top: 52px; width: min(320px, calc(100vw - 40px)); padding: 8px 24px 16px; background: #FFFFFF; color: var(--navy); box-shadow: 0 24px 60px rgba(7, 38, 53, 0.28); }
+#ust .mnav-p a { display: flex; align-items: center; min-height: 50px; border-top: 1px solid var(--line); font-size: 18px; line-height: 24px; font-weight: 600; letter-spacing: -0.03em; }
+#ust .mnav-p li:first-child a { border-top: 0; }
+#ust .mnav-p .mnav-x a { color: var(--blue-t); }
+#ust .hero { position: relative; display: flex; min-height: clamp(620px, 62vw, 900px); background: var(--navy); color: #FFFFFF; overflow: hidden; }
+#ust .hero-bg { position: absolute; left: 0; top: 0; width: 100%; height: 100%; max-width: none; object-fit: cover; object-position: 50% 55%; }
+#ust .hero-shade { position: absolute; left: 0; top: 0; right: 0; bottom: 0; background: linear-gradient(180deg, rgba(7, 38, 53, 0.86) 0%, rgba(7, 38, 53, 0.58) 32%, rgba(7, 38, 53, 0.5) 60%, rgba(7, 38, 53, 0.9) 100%); }
+#ust .hero-in { position: relative; display: flex; flex-direction: column; width: 100%; padding-top: clamp(150px, 16vw, 236px); padding-bottom: 20px; }
+#ust .hero-e { margin-bottom: 20px; font-size: 14px; line-height: 20px; font-weight: 600; color: var(--green); }
+#ust .h1 { max-width: 12em; font-size: clamp(36px, 3.75vw, 54px); line-height: 1; font-weight: 900; letter-spacing: -0.05em; text-wrap: balance; }
+#ust .hero-p { max-width: 600px; margin-top: 24px; font-size: 16px; line-height: 24px; color: #EEF3F5; }
+#ust .hero-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: auto; padding-top: 56px; }
+#ust .intro { position: relative; overflow: hidden; padding-bottom: clamp(40px, 5vw, 72px); }
+#ust .arc { position: absolute; pointer-events: none; fill: none; stroke: var(--green); stroke-width: 1.5; }
+#ust .intro .arc { right: -300px; top: -400px; width: 660px; height: 660px; }
+#ust .intro .wrap { position: relative; }
+#ust .intro-h { max-width: 17em; font-size: clamp(32px, 4.5vw, 66px); line-height: 1.08; font-weight: 600; letter-spacing: -0.055em; text-wrap: balance; }
+#ust .intro-b { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 20px; row-gap: 32px; align-items: end; margin-top: clamp(40px, 5vw, 72px); }
+#ust .intro-p { grid-column: 1 / span 5; font-size: 18px; line-height: 28px; letter-spacing: -0.03em; }
+#ust .tags { grid-column: 8 / span 5; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 10px; }
+#ust .tags li { display: flex; align-items: center; min-height: 40px; padding: 0 22px; border: 1px solid rgba(7, 38, 53, 0.3); border-radius: 9999px; font-size: 14px; line-height: 20px; font-weight: 600; }
+#ust .steps-sec { padding-top: clamp(56px, 7vw, 104px); }
+#ust .steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 20px; row-gap: 72px; margin-top: clamp(48px, 6vw, 88px); }
+#ust .tile { display: flex; align-items: center; justify-content: center; width: 160px; height: 160px; background: var(--tint); }
+#ust .tile svg { width: 76px; height: 76px; fill: none; stroke: var(--navy); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+#ust .tile .acc { stroke: var(--green); stroke-width: 2.25; }
+#ust .tile .wh { fill: var(--tint); }
+#ust .step-n { margin-top: 26px; font-size: 56px; line-height: 70px; font-weight: 600; letter-spacing: -0.06em; }
+#ust .step-h { margin-top: 2px; font-size: 22px; line-height: 30px; font-weight: 600; letter-spacing: -0.04em; }
+#ust .step-d { max-width: 290px; margin-top: 8px; font-size: 14px; line-height: 20px; color: var(--mute); }
+#ust .step-cta a { display: flex; flex-direction: column; height: 100%; min-height: 320px; padding: 28px; background: var(--navy); color: #FFFFFF; }
+#ust .step-cta-t { margin-top: auto; font-size: 22px; line-height: 30px; font-weight: 600; letter-spacing: -0.04em; }
+#ust .step-cta-l { margin-top: 14px; font-size: 14px; line-height: 20px; font-weight: 600; color: var(--green); }
+#ust .rows { margin-top: clamp(40px, 5vw, 72px); border-top: 1px solid var(--line); }
+#ust .rowl { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 4fr) 120px; column-gap: 20px; align-items: center; padding: 30px 0; border-bottom: 1px solid var(--line); }
+#ust .rowl-t { font-size: clamp(26px, 3.1vw, 44px); line-height: 1.15; font-weight: 600; letter-spacing: -0.05em; transition: color .2s; }
+#ust .rowl-k { font-size: 14px; line-height: 20px; color: var(--mute); }
+#ust .rowl-k b { display: block; color: var(--navy); font-weight: 600; }
+#ust .rowl svg { justify-self: end; width: 96px; height: 16px; stroke-width: 1.2; transition: transform .25s; }
+#ust .rowl:hover svg { transform: translateX(8px); }
+#ust .rowl:hover .rowl-t { color: var(--blue-t); }
+#ust .rows-foot { display: inline-flex; align-items: center; gap: 16px; margin-top: 36px; font-size: 14px; line-height: 20px; font-weight: 600; }
+#ust .bigfig { position: relative; margin-top: clamp(56px, 7vw, 104px); overflow: hidden; overflow: clip; background: var(--navy); }
+#ust .bigfig img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 35%; }
+#ust .bigfig svg { position: absolute; left: 0; top: 0; width: 100%; height: 100%; fill: none; stroke: var(--green); stroke-width: 1.5; }
+#ust .bigfig::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 34%; background: linear-gradient(180deg, rgba(7, 38, 53, 0) 0%, rgba(7, 38, 53, 0.72) 100%); }
+#ust .bigfig figcaption { position: absolute; left: 28px; right: 28px; bottom: 24px; z-index: 1; color: #FFFFFF; font-size: 14px; line-height: 20px; font-weight: 600; }
+#ust .why { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 20px; row-gap: 56px; align-items: start; }
+#ust .why-head { grid-column: 1 / span 5; }
+#ust .seal { position: relative; width: clamp(220px, 24vw, 340px); aspect-ratio: 1 / 1; margin-top: clamp(40px, 5vw, 72px); }
+#ust .seal-i { width: 100%; height: 100%; border-radius: 50%; overflow: hidden; }
+#ust .seal img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 38%; transform: scale(1.25); transform-origin: 50% 50%; }
+#ust .seal::after { content: ""; position: absolute; left: 24px; top: 24px; right: -24px; bottom: -24px; border: 1.5px solid var(--green); border-radius: 50%; pointer-events: none; }
+#ust .why-items { grid-column: 7 / span 6; display: grid; grid-template-columns: 1fr 1fr; column-gap: 20px; row-gap: 64px; }
+#ust .why-items li { padding-top: 20px; border-top: 1px solid var(--line); }
+#ust .why-items li:nth-child(even) { margin-top: 96px; }
+#ust .why-n { font-size: 14px; line-height: 20px; font-weight: 600; letter-spacing: 0; color: var(--green-t); }
+#ust .why-items h3 { margin-top: 40px; font-size: 22px; line-height: 30px; font-weight: 600; letter-spacing: -0.04em; }
+#ust .why-items li p:last-child { max-width: 290px; margin-top: 8px; font-size: 14px; line-height: 20px; color: var(--mute); }
+#ust .band { background: var(--navy); color: #FFFFFF; padding-top: var(--pad); }
+#ust .band-top { display: flex; justify-content: space-between; align-items: flex-end; gap: 40px; }
+#ust .band-l { max-width: 620px; }
+#ust .band-h { color: #FFFFFF; }
+#ust .band-h span { color: var(--green); }
+#ust .band .eyebrow { color: var(--green); }
+#ust .band-p { max-width: 470px; font-size: 16px; line-height: 24px; color: var(--onnavy); }
+#ust .mach-bg { --mpt: clamp(40px, 5vw, 72px); padding-top: var(--mpt); padding-bottom: var(--pad); background: linear-gradient(180deg, var(--navy) 0, var(--navy) calc(var(--mpt) + 13vw), #FFFFFF calc(var(--mpt) + 13vw), #FFFFFF 100%); color: var(--navy); }
+#ust .mach { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 20px; row-gap: 56px; }
+#ust .mach img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+#ust .mach-op { display: flex; justify-content: space-between; gap: 12px; margin-top: 20px; padding-bottom: 12px; border-bottom: 1px solid var(--line); font-size: 14px; line-height: 20px; font-weight: 600; }
+#ust .mach-op span { letter-spacing: 0; color: var(--green-t); }
+#ust .mach h3 { margin-top: 16px; font-size: 22px; line-height: 30px; font-weight: 600; letter-spacing: -0.04em; }
+#ust .mach-d { margin-top: 8px; font-size: 14px; line-height: 20px; color: var(--mute); }
+#ust .stat { display: flex; align-items: center; justify-content: center; gap: 20px; }
+#ust .stat-n { font-size: clamp(96px, 9.4vw, 136px); line-height: 1; font-weight: 600; letter-spacing: -0.06em; color: var(--green-t); }
+#ust .stat-l { font-size: 14px; line-height: 18px; font-weight: 600; letter-spacing: 0.02em; }
+#ust .stat-s { max-width: 540px; margin: 22px auto 0; text-align: center; font-size: 16px; line-height: 24px; }
+#ust .hyg { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 20px; row-gap: 48px; align-items: start; margin-top: clamp(64px, 8vw, 120px); }
+#ust .hyg-fig { grid-column: 1 / span 6; }
+#ust .hyg-fig img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+#ust .hyg-fig figcaption { margin-top: 14px; font-size: 14px; line-height: 20px; color: var(--mute); }
+#ust .hyg-txt { grid-column: 8 / span 5; }
+#ust .hyg-txt .sec-p { max-width: none; }
+#ust .clax { margin-top: 40px; border-top: 1px solid var(--navy); }
+#ust .clax-r { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; padding: 15px 0; border-bottom: 1px solid var(--line); }
+#ust .clax-r dt { font-size: 22px; line-height: 30px; font-weight: 600; letter-spacing: -0.04em; }
+#ust .clax-r dt span { display: inline-block; width: 44px; font-size: 14px; letter-spacing: 0; color: var(--green-t); }
+#ust .clax-r dd { font-size: 14px; line-height: 20px; text-align: right; color: var(--mute); }
+#ust .hyg-note { margin-top: 28px; font-size: 14px; line-height: 20px; font-weight: 600; }
+#ust .refs-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; }
+#ust .logos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: clamp(40px, 5vw, 64px); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+#ust .logos li { position: relative; display: flex; align-items: center; justify-content: center; min-height: 150px; padding: 24px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); text-align: center; font-size: 20px; line-height: 26px; font-weight: 600; letter-spacing: -0.04em; }
+#ust .logos li::after { content: ""; position: absolute; right: -3px; bottom: -3px; z-index: 1; width: 5px; height: 5px; border-radius: 50%; background: var(--green); }
+#ust .part-h { margin-top: clamp(48px, 6vw, 80px); margin-bottom: 20px; font-size: 14px; line-height: 20px; font-weight: 500; }
+#ust .partners { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 20px; row-gap: 32px; }
+#ust .partners div { padding-top: 16px; border-top: 1px solid var(--navy); }
+#ust .partners dt { font-size: 14px; line-height: 20px; color: var(--mute); }
+#ust .partners dd { margin-top: 4px; font-size: 22px; line-height: 30px; font-weight: 600; letter-spacing: -0.04em; }
+#ust .giant-k { font-size: clamp(44px, 9.6vw, 144px); line-height: 0.94; font-weight: 900; letter-spacing: -0.06em; }
+#ust .faq-g { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 20px; margin-top: clamp(40px, 5vw, 72px); }
+#ust .faq { grid-column: 5 / span 8; border-top: 1px solid var(--navy); }
+#ust .faq details { border-bottom: 1px solid var(--line); }
+#ust .faq summary { display: grid; grid-template-columns: 88px minmax(0, 1fr) 24px; column-gap: 20px; align-items: center; padding: 26px 0; cursor: pointer; list-style: none; font-size: 22px; line-height: 30px; font-weight: 600; letter-spacing: -0.04em; }
+#ust .faq summary::-webkit-details-marker { display: none; }
+#ust .faq-no { font-size: 14px; line-height: 20px; font-weight: 600; letter-spacing: 0; color: var(--green-t); }
+#ust .faq-ic { width: 20px; height: 20px; transition: transform .2s; }
+#ust .faq details[open] .faq-ic { transform: rotate(45deg); }
+#ust .faq-a { max-width: 640px; margin-left: 108px; padding-bottom: 28px; font-size: 16px; line-height: 24px; }
+#ust .faq-a .todo { display: inline-block; margin-top: 6px; }
+#ust .cta { background: var(--green); color: var(--navy); padding: var(--pad) 0; }
+#ust .cta-g { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 20px; row-gap: 48px; align-items: start; }
+#ust .cta-l { grid-column: 1 / span 5; }
+#ust .cta-h { font-size: clamp(34px, 4vw, 58px); line-height: 1.08; font-weight: 600; letter-spacing: -0.055em; text-wrap: balance; }
+#ust .cta-p { max-width: 500px; margin-top: 20px; font-size: 18px; line-height: 28px; font-weight: 600; letter-spacing: -0.03em; }
+#ust .cta-btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 36px; }
+#ust .ct { margin-top: 56px; border-top: 1px solid rgba(7, 38, 53, 0.35); }
+#ust .ct-r { display: grid; grid-template-columns: 120px minmax(0, 1fr); column-gap: 20px; padding: 14px 0; border-bottom: 1px solid rgba(7, 38, 53, 0.35); font-size: 14px; line-height: 20px; }
+#ust .ct-r dt { font-weight: 600; }
+#ust .ct-r a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+#ust .cta .todo { color: var(--navy); border-bottom-color: var(--navy); }
+#ust .form { grid-column: 7 / span 6; padding: clamp(24px, 3vw, 40px); background: #FFFFFF; }
+#ust .form-s { margin-top: 8px; font-size: 14px; line-height: 20px; color: var(--mute); }
+#ust .form-g { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 14px; margin-top: 6px; }
+#ust .fld-w { grid-column: 1 / -1; }
+#ust .opt { font-weight: 500; color: var(--mute); }
+#ust .form-h { font-size: 22px; line-height: 30px; font-weight: 600; letter-spacing: -0.04em; }
+#ust .fld { margin-top: 18px; }
+#ust .fld label { display: block; margin-bottom: 8px; font-size: 14px; line-height: 20px; font-weight: 600; }
+#ust .fld input, #ust .fld select { display: block; width: 100%; height: 54px; margin: 0; padding: 0 22px; border: 1px solid rgba(7, 38, 53, 0.3); border-radius: 9999px; background: #FFFFFF; color: var(--navy); font-family: var(--sans); font-size: 16px; line-height: 24px; font-weight: 500; letter-spacing: -0.02em; appearance: none; -webkit-appearance: none; }
+#ust .fld input::placeholder { color: #6B808A; opacity: 1; }
+#ust .fld input[type="number"] { -moz-appearance: textfield; }
+#ust .fld input::-webkit-outer-spin-button, #ust .fld input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+#ust .fld input:focus, #ust .fld select:focus { outline: 2px solid var(--blue); outline-offset: 1px; border-color: var(--blue); }
+#ust .sel { position: relative; display: block; }
+#ust .sel svg { position: absolute; right: 22px; top: 19px; width: 16px; height: 16px; pointer-events: none; }
+#ust .chk { display: flex; align-items: flex-start; gap: 12px; margin-top: 22px; font-size: 14px; line-height: 20px; }
+#ust .chk input { flex: none; width: 20px; height: 20px; margin: 0; accent-color: var(--blue); }
+#ust .form .pill { width: 100%; margin-top: 24px; }
+#ust .form-n { margin-top: 12px; font-size: 13px; line-height: 18px; color: var(--mute); text-align: center; }
+#ust .ftr { padding-top: clamp(64px, 8vw, 120px); }
+#ust .ftr-g { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 20px; row-gap: 56px; }
+#ust .ftr-c1 { grid-column: 2 / span 4; }
+#ust .ftr-c2 { grid-column: 6 / span 4; }
+#ust .ftr-c3 { grid-column: 10 / span 3; }
+#ust .ftr-h { margin-bottom: 26px; font-size: 14px; line-height: 20px; font-weight: 500; }
+#ust .ftr-c li a { font-size: 22px; line-height: 35px; font-weight: 600; letter-spacing: -0.04em; transition: color .2s; }
+#ust .ftr-c li a:hover { color: var(--blue-t); }
+#ust .ftr-s { margin-top: 26px; font-size: 14px; line-height: 20px; }
+#ust .ftr-s .todo { display: inline-block; margin-top: 4px; }
+#ust .ftr-bar { margin-top: clamp(64px, 8vw, 120px); background: var(--navy); color: #FFFFFF; }
+#ust .ftr-bar-in { display: flex; align-items: center; gap: 32px; min-height: 100px; padding-top: 20px; padding-bottom: 20px; font-size: 14px; line-height: 20px; font-weight: 600; }
+#ust .ftr-bar svg { display: block; width: 138px; height: 48px; }
+#ust .ftr-co { margin-right: auto; color: var(--onnavy); font-weight: 500; }
+#ust .ftr-bar .lang { margin-right: 0; }
+#ust .omur-head { max-width: 1000px; }
+#ust .omur-h { font-size: clamp(34px, 4.6vw, 68px); line-height: 1.06; font-weight: 600; letter-spacing: -0.055em; text-wrap: balance; }
+#ust .omur-p { max-width: 640px; margin-top: 24px; font-size: 18px; line-height: 28px; letter-spacing: -0.03em; }
+#ust .pillars { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 20px; row-gap: 48px; margin-top: clamp(48px, 6vw, 88px); }
+#ust .pillars li { padding-top: 22px; border-top: 2px solid var(--navy); }
+#ust .pil-n { font-size: 56px; line-height: 70px; font-weight: 600; letter-spacing: -0.06em; color: var(--green-t); }
+#ust .pillars h3 { margin-top: 18px; font-size: 26px; line-height: 32px; font-weight: 600; letter-spacing: -0.045em; }
+#ust .pillars li p:last-child { max-width: 380px; margin-top: 10px; font-size: 16px; line-height: 24px; color: var(--mute); }
+#ust .since { background: var(--green); color: var(--navy); padding: var(--pad) 0; overflow: hidden; }
+#ust .since-h { margin-top: 8px; font-size: clamp(54px, 12.6vw, 188px); line-height: 0.92; font-weight: 900; letter-spacing: -0.06em; }
+#ust .since-h span { display: block; }
+#ust .since-b { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 20px; row-gap: 40px; margin-top: clamp(40px, 5vw, 72px); }
+#ust .since-p { grid-column: 1 / span 5; font-size: 18px; line-height: 28px; font-weight: 600; letter-spacing: -0.03em; }
+#ust .since-l { grid-column: 7 / span 6; border-top: 1px solid rgba(7, 38, 53, 0.35); }
+#ust .since-l li { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); column-gap: 20px; align-items: baseline; padding: 18px 0; border-bottom: 1px solid rgba(7, 38, 53, 0.35); font-size: 14px; line-height: 20px; }
+#ust .since-l b { font-size: 18px; line-height: 24px; font-weight: 600; letter-spacing: -0.03em; }
+#ust .zoom { overflow: hidden; overflow: clip; }
+@keyframes kb {
+  from { scale: 1; }
+  to { scale: 1.12; }
+}
+@keyframes grow {
+  from { scale: 1.24; }
+  to { scale: 1; }
+}
+@keyframes unfold {
+  from { clip-path: inset(9% 11% 9% 11%); }
+  to { clip-path: inset(0% 0% 0% 0%); }
+}
+@keyframes up {
+  from { opacity: 0; translate: 0 26px; }
+  to { opacity: 1; translate: 0 0; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  #ust .hero-bg { animation: kb 24s ease-in-out infinite alternate; }
+  #ust .hero-in > * { animation: up 1s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+  #ust .hero-in > :nth-child(2) { animation-delay: .12s; }
+  #ust .hero-in > :nth-child(3) { animation-delay: .24s; }
+  #ust .hero-in > :nth-child(4) { animation-delay: .4s; }
+  #ust .zoom img, #ust .bigfig img, #ust .seal img { transition: transform 1s cubic-bezier(0.2, 0.7, 0.2, 1); }
+  #ust .zoom:hover img, #ust .bigfig:hover img { transform: scale(1.06); }
+  #ust .seal:hover img { transform: scale(1.34); }
+}
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    #ust .bigfig { animation: unfold linear both; animation-timeline: view(); animation-range: entry 10% cover 50%; }
+    #ust .bigfig img, #ust .zoom img { animation: grow linear both; animation-timeline: view(); animation-range: entry 0% cover 55%; }
+  }
+}
+#ust.js .rv { opacity: 0; translate: 0 32px; transition: opacity .9s cubic-bezier(0.2, 0.7, 0.2, 1), translate .9s cubic-bezier(0.2, 0.7, 0.2, 1); transition-delay: var(--d, 0s); }
+#ust.js .rv.in { opacity: 1; translate: 0 0; }
+#ust.js.nov .bigfig { clip-path: inset(9% 11% 9% 11%); transition: clip-path 1.4s cubic-bezier(0.2, 0.7, 0.2, 1); }
+#ust.js.nov .bigfig.in { clip-path: inset(0% 0% 0% 0%); }
+#ust.js.nov .bigfig img, #ust.js.nov .zoom img { scale: 1.24; transition: scale 1.6s cubic-bezier(0.2, 0.7, 0.2, 1), transform 1s cubic-bezier(0.2, 0.7, 0.2, 1); }
+#ust.js.nov .bigfig.in img, #ust.js.nov .zoom.in img { scale: 1; }
+@media (max-width: 1100px) {
+  #ust .nav, #ust .hdr .lang { display: none; }
+  #ust .hdr-in { justify-content: space-between; gap: 16px; }
+  #ust .mnav { display: block; }
+  #ust .intro-p { grid-column: 1 / -1; max-width: 620px; }
+  #ust .tags { grid-column: 1 / -1; justify-content: flex-start; }
+  #ust .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 56px; }
+  #ust .rowl { grid-template-columns: minmax(0, 1fr) 96px; row-gap: 10px; }
+  #ust .rowl-k { grid-column: 1; grid-row: 2; max-width: 520px; }
+  #ust .rowl svg { grid-column: 2; grid-row: 1; width: 72px; }
+  #ust .why-head, #ust .why-items { grid-column: 1 / -1; }
+  #ust .band-top { flex-direction: column; align-items: flex-start; gap: 20px; }
+  #ust .mach { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #ust .mach-bg { background: linear-gradient(180deg, var(--navy) 0, var(--navy) calc(var(--mpt) + 26vw), #FFFFFF calc(var(--mpt) + 26vw), #FFFFFF 100%); }
+  #ust .hyg-fig, #ust .hyg-txt { grid-column: 1 / -1; }
+  #ust .pillars { grid-template-columns: 1fr; row-gap: 36px; }
+  #ust .since-p, #ust .since-l { grid-column: 1 / -1; }
+  #ust .logos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #ust .partners { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #ust .faq { grid-column: 1 / -1; }
+  #ust .cta-l, #ust .form { grid-column: 1 / -1; }
+  #ust .ftr-c1, #ust .ftr-c2, #ust .ftr-c3 { grid-column: span 4; }
+}
+@media (max-width: 760px) {
+  #ust .hdr-in { height: 84px; }
+  #ust .logo svg { width: 126px; height: 44px; }
+  #ust .hdr.solid .hdr-in { height: 68px; }
+  #ust .hero { min-height: 660px; }
+  #ust .hero-btns { grid-template-columns: 1fr; padding-top: 40px; }
+  #ust .intro .arc { display: none; }
+  #ust .tile { width: 100%; height: auto; aspect-ratio: 1 / 1; }
+  #ust .step-n { margin-top: 18px; font-size: 44px; line-height: 52px; }
+  #ust .step-h { font-size: 19px; line-height: 26px; }
+  #ust .step-cta a { min-height: 0; padding: 20px; }
+  #ust .step-cta-t { font-size: 19px; line-height: 26px; }
+  #ust .rowl { padding: 24px 0; }
+  #ust .rowl svg { width: 44px; }
+  #ust .bigfig img { aspect-ratio: 4 / 3; }
+  #ust .bigfig figcaption { left: 16px; right: 16px; bottom: 14px; }
+  #ust .why-items li:nth-child(even) { margin-top: 48px; }
+  #ust .why-items { row-gap: 40px; }
+  #ust .why-items h3 { margin-top: 24px; font-size: 19px; line-height: 26px; }
+  #ust .mach h3 { font-size: 19px; line-height: 26px; }
+  #ust .logos li { min-height: 110px; padding: 16px; font-size: 16px; line-height: 22px; }
+  #ust .refs-head { flex-direction: column; align-items: flex-start; gap: 12px; }
+  #ust .partners dd { font-size: 19px; line-height: 26px; }
+  #ust .clax-r dt { font-size: 19px; line-height: 26px; }
+  #ust .clax-r dt span { width: 34px; }
+  #ust .faq summary { grid-template-columns: 44px minmax(0, 1fr) 20px; column-gap: 12px; padding: 22px 0; font-size: 18px; line-height: 24px; }
+  #ust .faq-a { margin-left: 0; }
+  #ust .pil-n { font-size: 44px; line-height: 52px; }
+  #ust .pillars h3 { font-size: 22px; line-height: 28px; }
+  #ust .since-l li { grid-template-columns: 1fr; row-gap: 4px; }
+  #ust .cta-btns .pill { width: 100%; }
+  #ust .ct-r { grid-template-columns: 88px minmax(0, 1fr); }
+  #ust .form-g { grid-template-columns: 1fr; }
+  #ust .ftr-c1, #ust .ftr-c2, #ust .ftr-c3 { grid-column: 1 / -1; }
+  #ust .ftr-g { row-gap: 44px; }
+  #ust .ftr-bar-in { flex-wrap: wrap; gap: 14px 24px; }
+  #ust .ftr-co { flex-basis: 100%; margin-right: 0; order: 5; }
+}
+.elementor-widget-html:has(#ust) { width: 100%; margin: 0 !important; }
+.e-con:has(#ust) { --padding-top: 0px; --padding-right: 0px; --padding-bottom: 0px; --padding-left: 0px; --gap: 0px; --row-gap: 0px; --column-gap: 0px; --content-width: 100%; --widgets-spacing: 0px; --widgets-spacing-row: 0px; --widgets-spacing-column: 0px; padding: 0 !important; max-width: none !important; }
+.e-con:has(#ust) > .e-con-inner { max-width: none !important; padding: 0 !important; gap: 0 !important; }
+.elementor-section:has(#ust) > .elementor-container { max-width: none !important; }
+.elementor-column:has(#ust) > .elementor-widget-wrap { padding: 0 !important; }
+</style>
+<div class="pg" id="ust" lang="tr">
+
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <a class="logo" href="#ust"><svg viewBox="0 0 400 139.34" role="img" aria-label="Aspak Bodrum, ana sayfa" xmlns="http://www.w3.org/2000/svg"><path fill="#FFFFFF" d="M369.32,82.3c.96-1.44,2.35-.73,3.67-1.39.8-.4.57-2.03-.17-2.76l-17.75-17.63-3.76,2.68.03,14.11c.01,5.35,7.29,3.03,7.25,4.96l-21.72.06c.36-.6,1.2-1.04,1.8-1.01,2.85.14,4.58-1.75,4.58-4.51l-.04-34.76c0-5.65-7.1-3.05-7.08-5.13l22.09-.08c-.88,2-2.43.89-3.64,1.42-2.14.15-3.3,2.01-3.29,4.11l.08,17.58c7.42-5.86,13.9-11.32,20.54-17.48.5-.47,1.01-1.93.94-2.55-.28-2.43-5.27-1.33-4.7-2.99l17.25-.23c.26,0,1.09.74.91.88l-.8.62c-3.4-.09-5.85,1.61-8.26,3.68l-16.14,13.94,21.38,21.25c3.47,3.45,7.08,3.82,12.15,4.98-8.68.74-16.53.38-25.31.26Z"/><path fill="#FFFFFF" d="M257.76,77.37c-.03,5.16,7.11,2.76,7.15,4.87-7.36.24-14.4.29-22.23-.03-.37-1.66,6.95.44,6.95-5.49l-.02-34.1c0-1.13-.59-2.98-1.31-3.53-.89-.69-2.65-1.08-3.89-1.18l-1.15-.09c-.18-.01-.25-.34-.18-.51.07-.15.73-.49,1.01-.48l20.59.04c8.99.02,19.59,4.05,18.95,14.44-.71,11.59-16.28,13.39-25.8,11.87l-.08,14.19ZM274.76,49.35c-.09-4.45-2.32-7.92-6.47-9.15-3.37-1-6.96-1.04-10.48-.86l-.05,21.02c4.84,1.69,10.47,1.15,14.39-2.41,2.36-2.14,2.68-5.25,2.61-8.59Z"/><path fill="#FFFFFF" d="M233.62,80.93c-5.25,2.73-11.17,3.21-16.88,2.2-5.82-1.03-8.75-3.47-11.89-.66l-.58-13.34c-.02-.37.96-1,1.25-.82,1.77,1.07.95,10.34,11.16,12.57,6.65,1.45,15.22.46,15.84-7.06.23-2.83-1.33-5.55-3.97-7.05-4.25-2.42-8.58-4.37-13.12-6.31-6.49-2.77-12.9-6.52-11.83-14.42.44-3.24,2.76-6.28,6.18-7.94,11.9-5.8,21.88,1.29,24.02-.67.71-.65,1.39-1.95,2.33-1.38l.16,12.24c0,.29-.26,1.08-.41,1.34-.19.34-1.44-.18-1.5-.58-.43-2.65-1.68-5.98-3.87-7.78-4.59-3.78-11.07-4.59-16.28-1.84-2.21,1.17-3.36,3.64-3.39,5.86-.04,2.35,1.53,4.6,3.84,5.85,4.65,2.52,9.33,4.49,14.2,6.64,3.61,1.59,7.47,3.31,9.71,6.73,3.71,5.68,1.2,13.2-4.98,16.41Z"/><path fill="#FFFFFF" d="M179.85,66.53l-20.27-.03-4.15,10.42c-.28.71.14,2.52.63,3.03,1.99,2.1,5.69.43,4.88,2.45l-17.29-.17c2.49-1.95,5.38-1.06,6.61-3.66l5.3-11.14,14.52-32.48c.86-.26,2.02-.27,2.91-.03l21.14,42.15c1.55,3.09,3.86,3.18,7.21,5.12-7.61.35-14.45.26-21.76.17-.6-1.9,2.59-.38,4.78-2.32.66-.58.76-2.67.36-3.49l-4.87-10.03ZM178.71,64.07l-9.61-19.33-8.51,19.38,18.12-.05Z"/><path fill="#FFFFFF" d="M314.84,66.55h-20.11c-1.11,2.95-6.2,11.35-3.47,13.67,1.3,1.1,3.49.37,5.02,1.97-6.14.29-11.63.4-17.82-.07,3.96-1.59,6.36-2.35,7.98-5.93l18.6-41.02c.22-.48,1.98-.7,2.41-.36s.85,1.03,1.26,1.87l19.51,39.78c1.67,3.41,4.01,4.13,7.92,5.71-7.03.41-13.35.25-20.39.18-.87-.44-.92-.86.26-.84,1.14-.31,2.38-.69,2.97-1.15.78-.6,1.04-2.55.65-3.41l-4.78-10.41ZM313.52,64.03c-3.24-6.94-6-12.82-9.5-19.15l-8.45,19.19,17.95-.04Z"/><path fill="#FFFFFF" d="M329.44,115.5l-.23-9.66-7.75,12.03-7.64-11.69c-.04,4.34-1.48,10.45,2.23,11.41l-5.41-.04c2.84-.33,2.07-8.33,2.06-11.18,0-1.84-.59-2.4-2.18-3.22,1.74-.12,3.76-.11,5.32.1l6.67,10.66,6.8-10.74,5.47-.02-2.37,1.1-.14,10.81c-.01.98.9,1.89,1.9,2.49h-6.75c.75-.43,2.03-1.38,2.02-2.06Z"/><path fill="#FFFFFF" d="M218.26,116.39c-1.59.95-3.51,1.26-5.2,1.25l-9.09-.05c.85-.55,1.81-1.38,1.81-2.06l.03-10.17c0-.41-.22-1.3-.55-1.44l-1.77-.71c2.31.28,16.94-1.79,15.18,3.94-.41,1.34-2.11,1.79-3.7,2.49l2.11.76c1.06.38,2.29,1.29,2.58,2.27.34,1.14-.11,2.95-1.4,3.72ZM215.85,106.59c-.06-3.14-4.58-3.17-7.19-2.83l.06,5.53c2.38.21,7.18.43,7.12-2.71ZM215.37,116.03c1.04-.45,1.41-2.5,1.12-3.37-.95-2.83-5.35-2.46-7.9-2.35l.13,6.15c2.29.42,4.31.59,6.66-.43Z"/><path fill="#FFFFFF" d="M281.29,117.54c-2.33-1.59-5.7-8.1-7.9-6.57-.16,2.67-1.16,5.53,1.78,6.6h-6.76c1.3-.68,2.09-1.33,2.09-2.55v-10.11c0-.61-1.24-1.22-2.13-1.72,2.23.1,16.77-1.61,14.59,4.47-.58,1.61-2.26,2.29-4.16,3.01l3.83,4.66c.71.86,1.95,1.63,2.86,2.23l-4.19-.03ZM279.84,106.99c.03-.71-.59-2.17-1.28-2.52-1.71-.88-3.63-.98-5.31-.5l.08,6.02c2.73.21,6.37-.13,6.51-3.01Z"/><path fill="#FFFFFF" d="M257.72,117.27c-4.07.6-7.95.29-11.5.29.92-.56,1.64-1.32,1.65-2.01l.1-10.26c0-.8-.8-1.47-1.82-2.12,4.79.01,16.84-1.45,18.37,5.64.87,4.06-2.52,7.83-6.78,8.47ZM259.2,115.08c3.05-2.57,2.76-7.44-.17-9.74-2.42-1.9-5.45-2.12-8.22-1.35l.06,12.48c2.89.54,5.91.65,8.33-1.39Z"/><path fill="#FFFFFF" d="M241.84,112.08c-1.51,6.29-10.07,6.71-14.38,4.37-2.61-1.41-4.08-3.92-3.91-6.62s1.86-4.96,4.61-6.1c3.9-1.61,8.51-1.34,11.81,1.5,2.01,1.73,2.47,4.32,1.86,6.84ZM237.38,115.03c2.07-2.9,1.98-7.37-.38-10-2.05-2.3-6.33-1.98-8.38.05-1.83,1.8-2.02,4.49-1.6,6.81.44,2.49,1.95,4.22,4.01,4.9s4.8.43,6.36-1.76Z"/><path fill="#FFFFFF" d="M302.1,103.14l4.9.02c-.83.55-1.98,1.38-1.98,2.07v7.01c.02,3.39-2.45,5.45-5.79,5.5-3.03.05-8.85.3-8.86-4.38v-8.15c-.02-.7-1.19-1.55-2.03-2.12l6.86.04c-.63.43-1.95,1.16-1.95,1.76l.03,8.69c.01,3.69,5.99,4.11,8.98,2.39.89-.51,1.62-2.42,1.63-3.65l.05-7.05c0-.56-.78-1.35-1.84-2.15Z"/><path fill="#FFFFFF" d="M95.09,125.12c-27.46,12.18-58.92,3.8-76.76-19.95C4.52,86.78,2.09,61.75,12.64,41.1,21.8,23.18,39.04,11.12,58.75,7.8c28.12-4.73,55.67,9.63,67.72,35.47,14.51,31.13-.52,68.17-31.37,81.85ZM124.33,93.06c9.75-21.13,6.06-45.48-8.94-62.86C92.59,3.78,52.52,2.09,27.07,25.74,5.45,45.83,2,79.22,19.64,103.2c9.94,13.51,24.57,22.43,41.35,24.76,26.48,3.68,52.24-10.85,63.34-34.89Z"/><path fill="#FFFFFF" d="M40.18,75.18l-4.55,11.78c-.4,1.04-.2,3.01.53,3.9.6.72,2.23,1.2,3.41,1.4l1.45.25c.3.05-.22,1.3-.61,1.3l-13.25.1c-.33,0-1.1-.37-1.37-.53-2.24-1.31,4.24-.32,5.9-4.49l18.29-45.83c1.52-.29,3.24-.31,4.77.1l18.5,38.06c3.13,6.43,8.45,10.75,15.74,11.56,4.13.46,8.62.24,12.23-2.09,2.92-1.87,3.81-5.23,3.64-8.58-.48-9.39-17.5-11.66-25.72-18.06-4.59-3.58-6.26-10.06-2.84-15.03,4.54-6.6,16.07-7.5,23.56-5.81l7.54,1.71.17,10.3c0,.4-.88.88-1.1.73-1.67-1.14-.14-4.88-4.89-8.47-4.68-3.54-11.15-4.15-16.28-1.2-2.45,1.41-3.3,4.04-3.26,6.63s1.53,5.1,4.13,6.36l9.72,4.71c3.87,1.87,7.71,3.64,11.19,6.08,4.99,3.5,6.59,9.42,4.36,15.18-4.6,11.89-24.22,11.06-34.28,7.64-6.23-2.12-10.4-6.6-13.2-12.27l-2.68-5.44h-21.14ZM60.32,72.82l-10.47-21.98-8.9,21.88,19.36.1Z"/></svg></a>
+    <nav class="nav" aria-label="Ana menü">
+      <a href="#surec">Süreç</a>
+      <a href="#hizmetler">Hizmetler</a>
+      <a href="#neden">Neden Aspak</a>
+      <a href="#tesis">Tesisimiz</a>
+      <a href="#omur">Tekstil Ömrü</a>
+      <a href="#referanslar">Referanslar</a>
+    </nav>
+    <div class="hdr-r">
+      <p class="lang"><span>TR</span><i aria-hidden="true">/</i><a href="#ust" lang="en" aria-label="English">EN</a></p>
+      <a class="pill pill-white pill-s" href="#teklif">Teklif Al</a>
+      <a class="round round-s" href="tel:+905306429403" aria-label="Bizi arayın: 0530 642 94 03"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3h3l1.5 4.5-2 1.5a12 12 0 0 0 6 6l1.5-2 4.5 1.5v3a2 2 0 0 1-2 2A16 16 0 0 1 4.5 5a2 2 0 0 1 2-2z" /></svg></a>
+      <details class="mnav">
+        <summary aria-label="Menü"><svg class="ic" width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14" /></svg></summary>
+        <nav class="mnav-p" aria-label="Mobil menü">
+          <ul>
+            <li><a href="#surec">Süreç</a></li>
+            <li><a href="#hizmetler">Hizmetler</a></li>
+            <li><a href="#neden">Neden Aspak</a></li>
+            <li><a href="#tesis">Tesisimiz</a></li>
+            <li><a href="#omur">Tekstil Ömrü</a></li>
+            <li><a href="#referanslar">Referanslar</a></li>
+            <li><a href="#iletisim">İletişim</a></li>
+            <li class="mnav-x"><a href="https://wa.me/905306429403">WhatsApp’tan yazın</a></li>
+          </ul>
+        </nav>
+      </details>
+    </div>
+  </div>
+</header>
+
+<main id="icerik">
+
+<section class="hero" aria-labelledby="h-ust">
+  <img class="hero-bg" src="img/aspak-34.webp" width="1881" height="1062" alt="Aspak Bodrum yıkama ve kurutma holü: mavi zeminde sarı yön okları, solda kurutucu, ortada yıkama makineleri." />
+  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="wrap hero-in">
+    <p class="hero-e">Otel tekstili için endüstriyel çamaşırhane · 1987’den bu yana Aspak tecrübesi</p>
+    <h1 class="h1" id="h-ust">TEKSTİL HİJYENİNİ BİZ ÜSTLENİRİZ</h1>
+    <p class="hero-p">Aspak Bodrum; otel, butik otel, apart ve restoranların tekstilini sayarak teslim alır, türüne özel programda yıkar, ütüler, katlar ve planlanan günde geri getirir.</p>
+    <div class="hero-btns">
+      <a class="pill pill-blue" href="#teklif">Teklif isteyin</a>
+      <a class="pill pill-ghost" href="#tesis">Tesisimizi inceleyin</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec intro" id="kurumsal" aria-labelledby="h-kurumsal">
+  <svg class="arc" viewBox="0 0 660 660" aria-hidden="true"><circle cx="330" cy="330" r="329" /></svg>
+  <div class="wrap">
+    <p class="eyebrow">Aspak Bodrum</p>
+    <h2 class="intro-h" id="h-kurumsal">Yalnızca bir çamaşırhane değil, güvenilir bir çözüm ortağı</h2>
+    <div class="intro-b">
+      <p class="intro-p">Otellerin, apartların ve restoranların tekstil hijyenini üstleniyoruz. Böylece ekibiniz çamaşırla değil, kendi işiyle ilgilenir.</p>
+      <ul class="tags" aria-label="Hizmet verdiğimiz tesisler">
+        <li>Oteller</li>
+        <li>Butik oteller</li>
+        <li>Apartlar</li>
+        <li>Restoranlar</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec tintbg omur" id="omur" aria-labelledby="h-omur">
+  <div class="wrap">
+    <div class="omur-head">
+      <p class="eyebrow">Tekstil ömrü</p>
+      <h2 class="omur-h" id="h-omur">Çarşaf ve havlularınız bir yatırım. Biz ömrünü uzatırız.</h2>
+      <p class="omur-p">Otellerin önemli gider kalemlerinden biri, tekstilin erken yıpranmasıdır. Bu yüzden yalnızca temiz yıkamayı değil, lifi korumayı hedefleriz: arıtılmış su, ölçülü kimyasal ve kumaşı yormayan makineler.</p>
+    </div>
+    <ol class="pillars">
+      <li>
+        <p class="pil-n">01</p>
+        <h3>Arıtılmış su</h3>
+        <p>Yıkama suyu ters ozmoz (RO) arıtmadan geçer. Kireç ve mineral kalıntısı azalır, lifte birikmez; havlu yumuşak, beyaz tekstil beyaz kalır.</p>
+      </li>
+      <li>
+        <p class="pil-n">02</p>
+        <h3>Otomatik kimyasal dozajı</h3>
+        <p>Diversey dozaj sistemi her yıkamaya gereken miktarda kimyasal verir. Fazlası lifi yormaz, eksiği leke bırakmaz, israf olmaz.</p>
+      </li>
+      <li>
+        <p class="pil-n">03</p>
+        <h3>Kumaşı yormayan makineler</h3>
+        <p>Tolkar Smartex yıkama makineleri dengeli ve yüksek devirde sıkar. Tekstil kurutucuya daha az nemle girer, kurutma kısalır, lif daha az yıpranır.</p>
+      </li>
+    </ol>
+    <div class="hyg" id="hijyen">
+      <figure class="hyg-fig">
+        <div class="zoom"><img src="img/aspak-06.webp" width="1920" height="1440" alt="Duvara monte Diversey dozaj ünitesi ve altında Clax etiketli kimyasal hatları." /></div>
+        <figcaption>Diversey otomatik dozaj ünitesi. Hatların üzerinde Clax ürün etiketleri.</figcaption>
+      </figure>
+      <div class="hyg-txt">
+        <p class="eyebrow">Hijyen ve kimyasal</p>
+        <h3 class="h2">Kullandığımız Diversey Clax serisi</h3>
+        <p class="sec-p">Ön yıkamadan yumuşatmaya kadar her aşamanın kimyasalını otomatik dozaj sistemi verir.</p>
+        <dl class="clax">
+          <div class="clax-r"><dt><span>01</span>Clax Colin</dt><dd>Ön yıkama</dd></div>
+          <div class="clax-r"><dt><span>02</span>Clax Supremo</dt><dd>Ana deterjan</dd></div>
+          <div class="clax-r"><dt><span>03</span>Clax Hypo</dt><dd>Ağartma ve sterilizasyon</dd></div>
+          <div class="clax-r"><dt><span>04</span>Clax Notr</dt><dd>pH nötralizasyonu</dd></div>
+          <div class="clax-r"><dt><span>05</span>Clax Soft</dt><dd>Tekstil yumuşatıcı</dd></div>
+        </dl>
+        <p class="hyg-note">Doğru kimyasal ve arıtılmış su, tekstilin rengini, dokusunu ve dayanıklılığını korur.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec steps-sec" id="surec" aria-labelledby="h-surec">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Aspak Bodrum ile nasıl çalışırsınız</p>
+      <h2 class="h2" id="h-surec">Toplamadan teslime yedi adım</h2>
+      <p class="sec-p">Tekstiliniz sayılarak teslim alınır, tesisimizde dört makine adımından geçer, kontrol edilip sayıldıktan sonra size döner.</p>
+    </div>
+    <ol class="steps">
+      <li class="step">
+        <div class="tile" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M6 18h30v24H6z" /><path d="M36 26h10l8 9v7H36z" /><circle class="wh" cx="18" cy="44" r="5" /><circle class="wh" cx="44" cy="44" r="5" /><path class="acc" d="M13 30h15M22 24l6 6-6 6" /></svg></div>
+        <p class="step-n">01</p>
+        <h3 class="step-h">Toplama</h3>
+        <p class="step-d">Planlanan günde tesisinizden alınır. Tekstil sayılarak teslim alınır.</p>
+      </li>
+      <li class="step">
+        <div class="tile" aria-hidden="true"><svg viewBox="0 0 64 64"><rect x="12" y="8" width="40" height="48" rx="3" /><path d="M12 19h40M38 13.5h8" /><circle cx="19" cy="13.500" r="1.500" /><circle cx="32" cy="37" r="12" /><path class="acc" d="M22.500 38c3-3 6 3 9.500 0s6.500 3 9.500 0" /></svg></div>
+        <p class="step-n">02</p>
+        <h3 class="step-h">Yıkama</h3>
+        <p class="step-d">Tekstil türüne özel program ve sıcaklık. Yıkama suyu ters ozmozdan geçirilir.</p>
+      </li>
+      <li class="step">
+        <div class="tile" aria-hidden="true"><svg viewBox="0 0 64 64"><rect x="12" y="8" width="40" height="48" rx="3" /><path d="M12 19h40M18 13.500h8" /><circle cx="32" cy="37" r="12" /><path class="acc" d="M27 43c-2-3 2-5 0-8s2-5 0-8M32 43c-2-3 2-5 0-8M37 43c-2-3 2-5 0-8" /></svg></div>
+        <p class="step-n">03</p>
+        <h3 class="step-h">Kurutma</h3>
+        <p class="step-d">Kumaşa zarar vermeden, ideal nemde kurutulur.</p>
+      </li>
+      <li class="step">
+        <div class="tile" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M8 44c0-9 5-16 14-16h20c8 0 14 7 14 16z" /><path d="M24 28v-6c0-3 2-5 5-5h17" /><path class="acc" d="M16 51v4M28 51v4M40 51v4M52 51v4" /></svg></div>
+        <p class="step-n">04</p>
+        <h3 class="step-h">Ütüleme</h3>
+        <p class="step-d">Profesyonel ütü hattından geçer.</p>
+      </li>
+      <li class="step">
+        <div class="tile" aria-hidden="true"><svg viewBox="0 0 64 64"><rect x="12" y="39" width="40" height="11" rx="5.500" /><rect x="12" y="28" width="40" height="11" rx="5.500" /><rect class="acc" x="12" y="17" width="40" height="11" rx="5.500" /></svg></div>
+        <p class="step-n">05</p>
+        <h3 class="step-h">Katlama</h3>
+        <p class="step-d">Otomatik sistemde katlanır.</p>
+      </li>
+      <li class="step">
+        <div class="tile" aria-hidden="true"><svg viewBox="0 0 64 64"><rect x="16" y="12" width="32" height="42" rx="3" /><rect class="wh" x="26" y="8" width="12" height="8" rx="2" /><path d="M24 46h16" /><path class="acc" d="M24 32l6 6 11-12" /></svg></div>
+        <p class="step-n">06</p>
+        <h3 class="step-h">Kontrol, sayım, paketleme</h3>
+        <p class="step-d">Kalite kontrolünden geçer, sayılır ve koruyucu ambalajla paketlenir.</p>
+      </li>
+      <li class="step">
+        <div class="tile" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M28 54V14h26v40M24 54h34" /><path d="M35 22h4M44 22h4M35 31h4M44 31h4M35 40h4M44 40h4" /><path class="acc" d="M6 34h14M14 28l6 6-6 6" /></svg></div>
+        <p class="step-n">07</p>
+        <h3 class="step-h">Teslim</h3>
+        <p class="step-d">Planlı ve zamanında tesisinize teslim edilir.</p>
+      </li>
+      <li class="step step-cta">
+        <a href="#teklif">
+          <span class="round" aria-hidden="true"><svg class="ic" width="20" height="20" viewBox="0 0 20 20"><path d="M4 10h12M11 5l5 5-5 5" /></svg></span>
+          <span class="step-cta-t">Toplama ve teslim günlerini tesisinize özel planlayalım</span>
+          <span class="step-cta-l">Teklif isteyin</span>
+        </a>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec tintbg" id="hizmetler" aria-labelledby="h-hizmetler">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Hizmetler</p>
+      <h2 class="h2" id="h-hizmetler">Tekstil türüne ve tesis ölçeğine göre dört hizmet</h2>
+    </div>
+    <ul class="rows">
+      <li><a class="rowl" href="#teklif">
+        <span class="rowl-t">Otel tekstili yıkama</span>
+        <span class="rowl-k"><b>Nevresim, çarşaf, yastık kılıfı, pike</b>Endüstriyel standartlarda yıkanır ve ütülenir.</span>
+        <svg class="ic" viewBox="0 0 96 16" aria-hidden="true"><path d="M1 8h93M88 2l6 6-6 6" /></svg>
+      </a></li>
+      <li><a class="rowl" href="#teklif">
+        <span class="rowl-t">Havlu ve banyo tekstili</span>
+        <span class="rowl-k"><b>Havlu, bornoz, banyo setleri</b>Yumuşaklığı ve tekstil ömrünü koruyan özel programlarla yıkanır.</span>
+        <svg class="ic" viewBox="0 0 96 16" aria-hidden="true"><path d="M1 8h93M88 2l6 6-6 6" /></svg>
+      </a></li>
+      <li><a class="rowl" href="#teklif">
+        <span class="rowl-t">Butik otel ve apart</span>
+        <span class="rowl-k"><b>Küçük ve orta ölçekli tesisler</b>Esnek ve düzenli servis planı, hızlı teslimat, güvenilir döngü.</span>
+        <svg class="ic" viewBox="0 0 96 16" aria-hidden="true"><path d="M1 8h93M88 2l6 6-6 6" /></svg>
+      </a></li>
+      <li><a class="rowl" href="#teklif">
+        <span class="rowl-t">Restoran tekstili</span>
+        <span class="rowl-k"><b>Masa örtüsü, peçete</b>Tekstil türüne özel program ve sıcaklıkta yıkanır.</span>
+        <svg class="ic" viewBox="0 0 96 16" aria-hidden="true"><path d="M1 8h93M88 2l6 6-6 6" /></svg>
+      </a></li>
+    </ul>
+    <a class="rows-foot" href="#teklif"><span class="round" aria-hidden="true"><svg class="ic" width="20" height="20" viewBox="0 0 20 20"><path d="M4 10h12M11 5l5 5-5 5" /></svg></span>Tesisiniz için teklif isteyin</a>
+    <figure class="bigfig">
+      <img src="img/aspak-23.webp" width="1920" height="1280" alt="Müskebi tesisinin yıkama holü: mavi zemin, sarı yön çizgileri, sağda yıkama makineleri ve hazırlık masaları." />
+      <svg viewBox="0 0 1400 788" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="1160" cy="60" r="560" /><circle cx="1340" cy="720" r="430" /></svg>
+      <figcaption>Yıkama holü, Müskebi tesisi</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="sec" id="neden" aria-labelledby="h-neden">
+  <div class="wrap why">
+    <div class="why-head">
+      <p class="eyebrow">Bizi ayıran</p>
+      <h2 class="h2" id="h-neden">Neden Aspak Bodrum</h2>
+      <div class="seal"><div class="seal-i"><img src="img/aspak-38.webp" width="1707" height="2560" alt="Tolkar yıkama makinesinin yuvarlak kapağı, ön görünüm." /></div></div>
+    </div>
+    <ul class="why-items">
+      <li>
+        <p class="why-n">01</p>
+        <h3>Yüksek kapasite</h3>
+        <p>Sezon yoğunluğunda kesintisiz üretim.</p>
+      </li>
+      <li>
+        <p class="why-n">02</p>
+        <h3>Doğru kimyasal kullanımı</h3>
+        <p>Diversey Clax serisi, otomatik dozajla.</p>
+      </li>
+      <li>
+        <p class="why-n">03</p>
+        <h3>Düzenli servis döngüsü</h3>
+        <p>Toplama ve teslim için tesisinize özel planlama.</p>
+      </li>
+      <li>
+        <p class="why-n">04</p>
+        <h3>Tekstil ömrü koruması</h3>
+        <p>Renk, doku ve dayanıklılık korunur.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="since" id="tecrube" aria-labelledby="h-tecrube">
+  <div class="wrap">
+    <p class="eyebrow">Tecrübe ve sezon güvencesi</p>
+    <h2 class="since-h" id="h-tecrube"><span>1987’DEN</span> BU YANA</h2>
+    <div class="since-b">
+      <p class="since-p">Aspak adı 1987’den bu yana Ege kıyısında otellerin tekstilini yıkıyor. 40 yıla yaklaşan bu tecrübe, sezonun en yoğun haftalarını önceden planlamayı ve tekstili zamanında teslim etmeyi öğretti. Aspak Bodrum bu birikimle kuruldu.</p>
+      <ul class="since-l">
+        <li><b>Temmuz ve ağustos sürpriz değil</b><span>Sezon yoğunluğunda üretim kesintisiz sürer.</span></li>
+        <li><b>Planlı döngü</b><span>Toplama ve teslim günleri tesisinize özel planlanır.</span></li>
+        <li><b>Sayarak teslim</b><span>Tekstil sayılarak alınır, kontrol edilip sayılarak geri getirilir.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="tesis" aria-labelledby="h-tesis">
+  <div class="band">
+    <div class="wrap">
+      <div class="band-top">
+        <div class="band-l">
+          <p class="eyebrow">Tesisimiz · Müskebi, Bodrum</p>
+          <h2 class="h2 band-h" id="h-tesis">Yıkamadan katlamaya her aşama <span>kendi tesisimizde.</span></h2>
+        </div>
+        <p class="band-p">Yıkama, kurutma, ütüleme ve katlama Tolkar makineleriyle yapılır. Kimyasalı Diversey otomatik dozaj sistemi verir, yıkama suyu ters ozmoz arıtmadan geçer.</p>
+      </div>
+    </div>
+  </div>
+  <div class="mach-bg">
+    <div class="wrap">
+      <ul class="mach">
+        <li>
+          <div class="zoom"><img src="img/aspak-36.webp" width="1707" height="2560" alt="Tolkar Smartex Miracle 120 yıkama makinesi, ön görünüm." /></div>
+          <p class="mach-op">Yıkama <span>01</span></p>
+          <h3>Tolkar Smartex Miracle 120</h3>
+          <p class="mach-d">Endüstriyel yıkama makineleri. Her tekstil türünü kendi programında ve sıcaklığında yıkar.</p>
+        </li>
+        <li>
+          <div class="zoom"><img src="img/aspak-37.webp" width="1920" height="1280" alt="Mavi gövdeli Tolkar 2700 LT kurutucular ve önlerinde tekstil arabaları." /></div>
+          <p class="mach-op">Kurutma <span>02</span></p>
+          <h3>Tolkar 2700 LT</h3>
+          <p class="mach-d">Büyük kapasiteli kurutucular. Tekstili kumaşa zarar vermeden, ideal nemde kurutur.</p>
+        </li>
+        <li>
+          <div class="zoom"><img src="img/aspak-20.webp" width="1920" height="1280" alt="Kırmızı panelli Tolkar Velo ütü hattı, yakın görünüm." /></div>
+          <p class="mach-op">Ütüleme <span>03</span></p>
+          <h3>Tolkar Velo</h3>
+          <p class="mach-d">Endüstriyel ütü hattı. Kurutmadan çıkan tekstili ütüler.</p>
+        </li>
+        <li>
+          <div class="zoom"><img src="img/aspak-31.webp" width="1920" height="1280" alt="Beyaz duvarlı bölümde Tolkar Vigo otomatik katlama makinesi." /></div>
+          <p class="mach-op">Katlama <span>04</span></p>
+          <h3>Tolkar Vigo</h3>
+          <p class="mach-d">Otomatik katlama sistemi. Ütülenen tekstili otomatik olarak katlar.</p>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="referanslar" aria-labelledby="h-referanslar">
+  <div class="wrap">
+    <div class="refs-head">
+      <div class="sec-head">
+        <p class="eyebrow">Referanslar</p>
+        <h2 class="h2" id="h-referanslar">Referans tesisler ve çözüm ortakları</h2>
+      </div>
+    </div>
+    <ul class="logos">
+      <li>Maxx Royal</li>
+      <li>Caja by Maxx Royal</li>
+      <li>Mandarin Oriental, Bodrum</li>
+      <li>The Norm Collection</li>
+      <li>Door’a Yalıkavak Marina Hotel</li>
+      <li>Voyage Bodrum</li>
+      <li>Kempinski Hotel Barbaros Bay Bodrum</li>
+      <li>Club Shark Hotel</li>
+    </ul>
+    <p class="part-h">Çözüm ortakları</p>
+    <dl class="partners">
+      <div><dt>Kimyasal</dt><dd>Diversey</dd></div>
+      <div><dt>Makine</dt><dd>Tolkar</dd></div>
+      <div><dt>RO su sistemi</dt><dd>ozmoz</dd></div>
+      <div><dt>Lojistik</dt><dd>Iveco</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="sec tintbg" id="sss" aria-labelledby="h-sss">
+  <div class="wrap">
+    <p class="eyebrow">Sorular</p>
+    <h2 class="giant-k" id="h-sss">SIK SORULAN SORULAR</h2>
+    <div class="faq-g">
+      <div class="faq">
+        <details open="open">
+          <summary><span class="faq-no">No.01</span><span>Hangi tekstilleri yıkıyorsunuz?</span><svg class="ic faq-ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 4v12M4 10h12" /></svg></summary>
+          <p class="faq-a">Otel tekstili (nevresim, çarşaf, yastık kılıfı, pike), havlu ve banyo tekstili (havlu, bornoz, banyo setleri) ve restoran tekstili (masa örtüsü, peçete). Her grup, türüne özel program ve sıcaklıkta yıkanır.</p>
+        </details>
+        <details>
+          <summary><span class="faq-no">No.02</span><span>Hangi bölgelere hizmet veriyorsunuz?</span><svg class="ic faq-ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 4v12M4 10h12" /></svg></summary>
+          <p class="faq-a">Bodrum merkezi ve çevresinde, Yalıkavak ve Turgutreis dahil, hizmet veriyoruz. Tesisimiz Müskebi’dedir.</p>
+        </details>
+        <details>
+          <summary><span class="faq-no">No.03</span><span>Toplama ve teslim nasıl planlanıyor?</span><svg class="ic faq-ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 4v12M4 10h12" /></svg></summary>
+          <p class="faq-a">Toplama ve teslim günleri tesisinize özel planlanır. Tekstil sayılarak teslim alınır; yıkama, kurutma, ütü ve katlamadan sonra kontrol edilip sayılır, paketlenerek planlanan günde geri getirilir.</p>
+        </details>
+        <details>
+          <summary><span class="faq-no">No.04</span><span>Sezon yoğunluğunda hizmet aksar mı?</span><svg class="ic faq-ic" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 4v12M4 10h12" /></svg></summary>
+          <p class="faq-a">Hayır. Yüksek kapasitemiz sayesinde sezon yoğunluğunda da üretim kesintisiz sürer.</p>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="iletisim" aria-labelledby="h-iletisim">
+  <div class="wrap cta-g">
+    <div class="cta-l">
+      <p class="eyebrow">İletişim</p>
+      <h2 class="cta-h" id="h-iletisim">Tesisiniz için teklif isteyin</h2>
+      <p class="cta-p">Otelinizi kısaca tanıtın. Ön değerlendirmeyi yapıp sizi arayalım, toplama ve teslim planını birlikte belirleyelim.</p>
+      <p class="cta-btns">
+        <a class="pill pill-navy" href="tel:+905306429403">0530 642 94 03</a>
+        <a class="pill pill-line" href="https://wa.me/905306429403">WhatsApp’tan yazın</a>
+      </p>
+      <dl class="ct">
+        <div class="ct-r"><dt>E-posta</dt><dd><a href="mailto:info@aspakbodrum.com">info@aspakbodrum.com</a></dd></div>
+        <div class="ct-r"><dt>Adres</dt><dd>Müskebi, Bekiroğlu Cd. No:&#160;6A İç Kapı No:&#160;A, 48420 Bodrum&#160;/&#160;Muğla<br /><a href="https://maps.app.goo.gl/hYBN1LpkU4exiFEZ7">Haritada aç</a></dd></div>
+        <div class="ct-r"><dt>Saatler</dt><dd>Pazartesi–Cuma 08:00–17:00<br />Hafta sonu kapalı</dd></div>
+      </dl>
+    </div>
+    <form class="form" id="teklif" action="#" aria-label="Kurumsal teklif ve ön değerlendirme formu">
+      <p class="form-h">Kurumsal teklif ve ön değerlendirme</p>
+      <p class="form-s">Bilgileriniz yalnızca ön değerlendirme için kullanılır. Ekibimiz sizi arayarak toplama ve teslim planını birlikte belirler.</p>
+      <div class="form-g">
+        <p class="fld fld-w">
+          <label for="f-ad">Otel / tesis adı</label>
+          <input id="f-ad" name="tesis-adi" type="text" autocomplete="organization" required="required" />
+        </p>
+        <p class="fld">
+          <label for="f-tip">Tesis tipi</label>
+          <span class="sel"><select id="f-tip" name="tesis-tipi" required="required"><option value="" selected="selected">Seçin</option><option value="otel">Otel / Resort</option><option value="butik">Butik otel</option><option value="apart">Apart</option><option value="restoran">Restoran</option><option value="diger">Diğer</option></select><svg class="ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" /></svg></span>
+        </p>
+        <p class="fld">
+          <label for="f-oda">Oda sayısı</label>
+          <input id="f-oda" name="oda-sayisi" type="number" min="1" inputmode="numeric" placeholder="ör. 120" required="required" />
+        </p>
+        <p class="fld">
+          <label for="f-donem">Çalışma dönemi</label>
+          <span class="sel"><select id="f-donem" name="calisma-donemi" required="required"><option value="" selected="selected">Seçin</option><option value="yil-boyu">Yıl boyu açık</option><option value="sezonluk">Sezonluk</option></select><svg class="ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" /></svg></span>
+        </p>
+        <p class="fld">
+          <label for="f-konum">Konum <span class="opt">(isteğe bağlı)</span></label>
+          <input id="f-konum" name="konum" type="text" placeholder="ör. Yalıkavak" />
+        </p>
+        <p class="fld">
+          <label for="f-yetkili">Yetkili kişi</label>
+          <input id="f-yetkili" name="yetkili" type="text" autocomplete="name" placeholder="Ad soyad" required="required" />
+        </p>
+        <p class="fld">
+          <label for="f-gorev">Görevi <span class="opt">(isteğe bağlı)</span></label>
+          <input id="f-gorev" name="gorev" type="text" autocomplete="organization-title" placeholder="ör. Kat hizmetleri müdürü" />
+        </p>
+        <p class="fld">
+          <label for="f-tel">Telefon</label>
+          <input id="f-tel" name="telefon" type="tel" autocomplete="tel" placeholder="05xx xxx xx xx" required="required" />
+        </p>
+        <p class="fld">
+          <label for="f-eposta">E-posta <span class="opt">(isteğe bağlı)</span></label>
+          <input id="f-eposta" name="eposta" type="email" autocomplete="email" placeholder="ad@otel.com" />
+        </p>
+        <p class="fld fld-w">
+          <label for="f-miktar">Günlük tahmini miktar <span class="opt">(isteğe bağlı)</span></label>
+          <input id="f-miktar" name="miktar" type="text" placeholder="kg veya parça" />
+        </p>
+      </div>
+      <label class="chk" id="kvkk">
+        <input type="checkbox" name="kvkk" required="required" />
+        <span>Bilgilerimin teklif hazırlanması amacıyla işlenmesini kabul ediyorum (KVKK).</span>
+      </label>
+      <button class="pill pill-blue" type="submit">Teklif iste</button>
+      <p class="form-n">Gönderdiğinizde talebiniz WhatsApp’ta hazır mesaj olarak açılır.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="ftr">
+  <div class="wrap ftr-g">
+    <nav class="ftr-c ftr-c1" aria-label="Alt menü">
+      <p class="ftr-h">Site</p>
+      <ul>
+        <li><a href="#surec">Süreç</a></li>
+        <li><a href="#hizmetler">Hizmetler</a></li>
+        <li><a href="#neden">Neden Aspak</a></li>
+        <li><a href="#tesis">Tesisimiz</a></li>
+        <li><a href="#omur">Tekstil ömrü</a></li>
+        <li><a href="#tecrube">Tecrübe</a></li>
+        <li><a href="#referanslar">Referanslar</a></li>
+        <li><a href="#sss">Sorular</a></li>
+      </ul>
+    </nav>
+    <div class="ftr-c ftr-c2">
+      <p class="ftr-h">Hizmetler</p>
+      <ul>
+        <li><a href="#hizmetler">Otel tekstili yıkama</a></li>
+        <li><a href="#hizmetler">Havlu ve banyo tekstili</a></li>
+        <li><a href="#hizmetler">Butik otel ve apart</a></li>
+        <li><a href="#hizmetler">Restoran tekstili</a></li>
+      </ul>
+    </div>
+    <div class="ftr-c ftr-c3">
+      <p class="ftr-h">İletişim</p>
+      <ul>
+        <li><a href="#teklif">Teklif isteyin</a></li>
+        <li><a href="tel:+905306429403">0530 642 94 03</a></li>
+        <li><a href="https://wa.me/905306429403">WhatsApp</a></li>
+      </ul>
+      <p class="ftr-s"><a href="mailto:info@aspakbodrum.com">info@aspakbodrum.com</a><br />Müskebi, Bekiroğlu Cd. No:&#160;6A İç Kapı No:&#160;A<br />48420 Bodrum / Muğla</p>
+    </div>
+  </div>
+  <div class="ftr-bar">
+    <div class="wrap ftr-bar-in">
+      <a href="#ust"><svg viewBox="0 0 400 139.34" role="img" aria-label="Aspak Bodrum" xmlns="http://www.w3.org/2000/svg"><path fill="#FFFFFF" d="M369.32,82.3c.96-1.44,2.35-.73,3.67-1.39.8-.4.57-2.03-.17-2.76l-17.75-17.63-3.76,2.68.03,14.11c.01,5.35,7.29,3.03,7.25,4.96l-21.72.06c.36-.6,1.2-1.04,1.8-1.01,2.85.14,4.58-1.75,4.58-4.51l-.04-34.76c0-5.65-7.1-3.05-7.08-5.13l22.09-.08c-.88,2-2.43.89-3.64,1.42-2.14.15-3.3,2.01-3.29,4.11l.08,17.58c7.42-5.86,13.9-11.32,20.54-17.48.5-.47,1.01-1.93.94-2.55-.28-2.43-5.27-1.33-4.7-2.99l17.25-.23c.26,0,1.09.74.91.88l-.8.62c-3.4-.09-5.85,1.61-8.26,3.68l-16.14,13.94,21.38,21.25c3.47,3.45,7.08,3.82,12.15,4.98-8.68.74-16.53.38-25.31.26Z"/><path fill="#FFFFFF" d="M257.76,77.37c-.03,5.16,7.11,2.76,7.15,4.87-7.36.24-14.4.29-22.23-.03-.37-1.66,6.95.44,6.95-5.49l-.02-34.1c0-1.13-.59-2.98-1.31-3.53-.89-.69-2.65-1.08-3.89-1.18l-1.15-.09c-.18-.01-.25-.34-.18-.51.07-.15.73-.49,1.01-.48l20.59.04c8.99.02,19.59,4.05,18.95,14.44-.71,11.59-16.28,13.39-25.8,11.87l-.08,14.19ZM274.76,49.35c-.09-4.45-2.32-7.92-6.47-9.15-3.37-1-6.96-1.04-10.48-.86l-.05,21.02c4.84,1.69,10.47,1.15,14.39-2.41,2.36-2.14,2.68-5.25,2.61-8.59Z"/><path fill="#FFFFFF" d="M233.62,80.93c-5.25,2.73-11.17,3.21-16.88,2.2-5.82-1.03-8.75-3.47-11.89-.66l-.58-13.34c-.02-.37.96-1,1.25-.82,1.77,1.07.95,10.34,11.16,12.57,6.65,1.45,15.22.46,15.84-7.06.23-2.83-1.33-5.55-3.97-7.05-4.25-2.42-8.58-4.37-13.12-6.31-6.49-2.77-12.9-6.52-11.83-14.42.44-3.24,2.76-6.28,6.18-7.94,11.9-5.8,21.88,1.29,24.02-.67.71-.65,1.39-1.95,2.33-1.38l.16,12.24c0,.29-.26,1.08-.41,1.34-.19.34-1.44-.18-1.5-.58-.43-2.65-1.68-5.98-3.87-7.78-4.59-3.78-11.07-4.59-16.28-1.84-2.21,1.17-3.36,3.64-3.39,5.86-.04,2.35,1.53,4.6,3.84,5.85,4.65,2.52,9.33,4.49,14.2,6.64,3.61,1.59,7.47,3.31,9.71,6.73,3.71,5.68,1.2,13.2-4.98,16.41Z"/><path fill="#FFFFFF" d="M179.85,66.53l-20.27-.03-4.15,10.42c-.28.71.14,2.52.63,3.03,1.99,2.1,5.69.43,4.88,2.45l-17.29-.17c2.49-1.95,5.38-1.06,6.61-3.66l5.3-11.14,14.52-32.48c.86-.26,2.02-.27,2.91-.03l21.14,42.15c1.55,3.09,3.86,3.18,7.21,5.12-7.61.35-14.45.26-21.76.17-.6-1.9,2.59-.38,4.78-2.32.66-.58.76-2.67.36-3.49l-4.87-10.03ZM178.71,64.07l-9.61-19.33-8.51,19.38,18.12-.05Z"/><path fill="#FFFFFF" d="M314.84,66.55h-20.11c-1.11,2.95-6.2,11.35-3.47,13.67,1.3,1.1,3.49.37,5.02,1.97-6.14.29-11.63.4-17.82-.07,3.96-1.59,6.36-2.35,7.98-5.93l18.6-41.02c.22-.48,1.98-.7,2.41-.36s.85,1.03,1.26,1.87l19.51,39.78c1.67,3.41,4.01,4.13,7.92,5.71-7.03.41-13.35.25-20.39.18-.87-.44-.92-.86.26-.84,1.14-.31,2.38-.69,2.97-1.15.78-.6,1.04-2.55.65-3.41l-4.78-10.41ZM313.52,64.03c-3.24-6.94-6-12.82-9.5-19.15l-8.45,19.19,17.95-.04Z"/><path fill="#FFFFFF" d="M329.44,115.5l-.23-9.66-7.75,12.03-7.64-11.69c-.04,4.34-1.48,10.45,2.23,11.41l-5.41-.04c2.84-.33,2.07-8.33,2.06-11.18,0-1.84-.59-2.4-2.18-3.22,1.74-.12,3.76-.11,5.32.1l6.67,10.66,6.8-10.74,5.47-.02-2.37,1.1-.14,10.81c-.01.98.9,1.89,1.9,2.49h-6.75c.75-.43,2.03-1.38,2.02-2.06Z"/><path fill="#FFFFFF" d="M218.26,116.39c-1.59.95-3.51,1.26-5.2,1.25l-9.09-.05c.85-.55,1.81-1.38,1.81-2.06l.03-10.17c0-.41-.22-1.3-.55-1.44l-1.77-.71c2.31.28,16.94-1.79,15.18,3.94-.41,1.34-2.11,1.79-3.7,2.49l2.11.76c1.06.38,2.29,1.29,2.58,2.27.34,1.14-.11,2.95-1.4,3.72ZM215.85,106.59c-.06-3.14-4.58-3.17-7.19-2.83l.06,5.53c2.38.21,7.18.43,7.12-2.71ZM215.37,116.03c1.04-.45,1.41-2.5,1.12-3.37-.95-2.83-5.35-2.46-7.9-2.35l.13,6.15c2.29.42,4.31.59,6.66-.43Z"/><path fill="#FFFFFF" d="M281.29,117.54c-2.33-1.59-5.7-8.1-7.9-6.57-.16,2.67-1.16,5.53,1.78,6.6h-6.76c1.3-.68,2.09-1.33,2.09-2.55v-10.11c0-.61-1.24-1.22-2.13-1.72,2.23.1,16.77-1.61,14.59,4.47-.58,1.61-2.26,2.29-4.16,3.01l3.83,4.66c.71.86,1.95,1.63,2.86,2.23l-4.19-.03ZM279.84,106.99c.03-.71-.59-2.17-1.28-2.52-1.71-.88-3.63-.98-5.31-.5l.08,6.02c2.73.21,6.37-.13,6.51-3.01Z"/><path fill="#FFFFFF" d="M257.72,117.27c-4.07.6-7.95.29-11.5.29.92-.56,1.64-1.32,1.65-2.01l.1-10.26c0-.8-.8-1.47-1.82-2.12,4.79.01,16.84-1.45,18.37,5.64.87,4.06-2.52,7.83-6.78,8.47ZM259.2,115.08c3.05-2.57,2.76-7.44-.17-9.74-2.42-1.9-5.45-2.12-8.22-1.35l.06,12.48c2.89.54,5.91.65,8.33-1.39Z"/><path fill="#FFFFFF" d="M241.84,112.08c-1.51,6.29-10.07,6.71-14.38,4.37-2.61-1.41-4.08-3.92-3.91-6.62s1.86-4.96,4.61-6.1c3.9-1.61,8.51-1.34,11.81,1.5,2.01,1.73,2.47,4.32,1.86,6.84ZM237.38,115.03c2.07-2.9,1.98-7.37-.38-10-2.05-2.3-6.33-1.98-8.38.05-1.83,1.8-2.02,4.49-1.6,6.81.44,2.49,1.95,4.22,4.01,4.9s4.8.43,6.36-1.76Z"/><path fill="#FFFFFF" d="M302.1,103.14l4.9.02c-.83.55-1.98,1.38-1.98,2.07v7.01c.02,3.39-2.45,5.45-5.79,5.5-3.03.05-8.85.3-8.86-4.38v-8.15c-.02-.7-1.19-1.55-2.03-2.12l6.86.04c-.63.43-1.95,1.16-1.95,1.76l.03,8.69c.01,3.69,5.99,4.11,8.98,2.39.89-.51,1.62-2.42,1.63-3.65l.05-7.05c0-.56-.78-1.35-1.84-2.15Z"/><path fill="#FFFFFF" d="M95.09,125.12c-27.46,12.18-58.92,3.8-76.76-19.95C4.52,86.78,2.09,61.75,12.64,41.1,21.8,23.18,39.04,11.12,58.75,7.8c28.12-4.73,55.67,9.63,67.72,35.47,14.51,31.13-.52,68.17-31.37,81.85ZM124.33,93.06c9.75-21.13,6.06-45.48-8.94-62.86C92.59,3.78,52.52,2.09,27.07,25.74,5.45,45.83,2,79.22,19.64,103.2c9.94,13.51,24.57,22.43,41.35,24.76,26.48,3.68,52.24-10.85,63.34-34.89Z"/><path fill="#FFFFFF" d="M40.18,75.18l-4.55,11.78c-.4,1.04-.2,3.01.53,3.9.6.72,2.23,1.2,3.41,1.4l1.45.25c.3.05-.22,1.3-.61,1.3l-13.25.1c-.33,0-1.1-.37-1.37-.53-2.24-1.31,4.24-.32,5.9-4.49l18.29-45.83c1.52-.29,3.24-.31,4.77.1l18.5,38.06c3.13,6.43,8.45,10.75,15.74,11.56,4.13.46,8.62.24,12.23-2.09,2.92-1.87,3.81-5.23,3.64-8.58-.48-9.39-17.5-11.66-25.72-18.06-4.59-3.58-6.26-10.06-2.84-15.03,4.54-6.6,16.07-7.5,23.56-5.81l7.54,1.71.17,10.3c0,.4-.88.88-1.1.73-1.67-1.14-.14-4.88-4.89-8.47-4.68-3.54-11.15-4.15-16.28-1.2-2.45,1.41-3.3,4.04-3.26,6.63s1.53,5.1,4.13,6.36l9.72,4.71c3.87,1.87,7.71,3.64,11.19,6.08,4.99,3.5,6.59,9.42,4.36,15.18-4.6,11.89-24.22,11.06-34.28,7.64-6.23-2.12-10.4-6.6-13.2-12.27l-2.68-5.44h-21.14ZM60.32,72.82l-10.47-21.98-8.9,21.88,19.36.1Z"/></svg></a>
+      <p class="ftr-co">Aspak Bodrum Endüstriyel Temizlik Turizm ve Taşımacılık Ltd. Şti.</p>
+      <p>© 2026</p>
+      <p><a href="#kvkk">KVKK</a></p>
+      <p class="lang"><span>TR</span><i aria-hidden="true">/</i><a href="#ust" lang="en" aria-label="English">EN</a></p>
+    </div>
+  </div>
+</footer>
+</div>
+<script>
+(function () {
+  var root = document.getElementById('ust');
+  if (!root) return;
+  var hdr = root.querySelector('.hdr');
+  var onScroll = function () { if (hdr) hdr.classList.toggle('solid', window.scrollY > 60); };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  var form = root.querySelector('.form');
+  if (form) form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var lines = ['Merhaba, kurumsal teklif ve ön değerlendirme talebim var.'];
+    Array.prototype.forEach.call(form.querySelectorAll('input, select'), function (el) {
+      if (!el.name || el.type === 'checkbox') return;
+      var val = el.tagName === 'SELECT' ? (el.selectedIndex > 0 ? el.options[el.selectedIndex].text : '') : el.value.trim();
+      if (!val) return;
+      var lab = form.querySelector('label[for="' + el.id + '"]');
+      lines.push((lab ? lab.childNodes[0].textContent.trim() : el.name) + ': ' + val);
+    });
+    var msg = lines.join('\n');
+    window.open('https://wa.me/905306429403?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+  });
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce || !('IntersectionObserver' in window)) return;
+  root.classList.add('js');
+  if (!(window.CSS && CSS.supports && CSS.supports('animation-timeline: view()'))) root.classList.add('nov');
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) {
+      if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+    });
+  }, { rootMargin: '0px 0px -8% 0px', threshold: 0 });
+  var sel = '.sec-head, .intro-h, .intro-b, .steps > li, .rows > li, .rows-foot, .why-items > li, .seal, .band-top, .mach > li, .omur-head, .pillars > li, .since-h, .since-b, .hyg-fig, .hyg-txt, .refs-head, .logos > li, .part-h, .partners > div, .giant-k, .faq, .cta-l, .form, .ftr-c';
+  Array.prototype.forEach.call(root.querySelectorAll(sel), function (el) {
+    var i = Array.prototype.indexOf.call(el.parentNode.children, el);
+    el.style.setProperty('--d', ((i % 4) * 0.08) + 's');
+    el.classList.add('rv');
+    io.observe(el);
+  });
+  Array.prototype.forEach.call(root.querySelectorAll('.bigfig, .zoom'), function (el) { io.observe(el); });
+})();
+</script>
+</body>
+</html>
