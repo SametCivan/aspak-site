@@ -1,0 +1,53 @@
+/* Hareket katmanı (GSAP + Lenis).
+   Kurallar yalnızca site.js çalışıp #ust'e "gs" sınıfını eklediğinde devreye girer.
+   Hareket azaltma açıkken (Windows "Animasyon efektleri" kapalı) sayfa sabit ve eksiksiz görünür. */
+
+/* Lenis yumuşak kaydırma */
+html.lenis, html.lenis body { height: auto; }
+html.lenis { scroll-behavior: auto !important; }
+.lenis:not(.lenis-autoToggle).lenis-stopped { overflow: clip; }
+.lenis [data-lenis-prevent] { overscroll-behavior: contain; }
+.lenis.lenis-smooth iframe { pointer-events: none; }
+
+/* Sayfa ilerleme çizgisi (menünün altında) */
+#ust .prog { display: none; }
+#ust.gs .prog { display: block; position: absolute; left: 0; right: 0; bottom: 0; height: 2px; pointer-events: none; }
+#ust.gs .prog span { display: block; height: 100%; background: var(--green); transform: scaleX(0); transform-origin: 0 50%; }
+
+/* Başlıkların kelime kelime açılması */
+#ust .w { display: inline-block; overflow: hidden; overflow: clip; vertical-align: top; padding: 0.12em 0; margin: -0.12em 0; }
+#ust .wi { display: inline-block; }
+
+/* Kaydırınca büyüyen fotoğraflar */
+#ust.gs .zoom img, #ust.gs .bigfig img { scale: var(--zs, 1); }
+
+/* Süreç adımlarındaki fotoğraflar yalnızca yolculuk görünümünde */
+#ust .st-ph { display: none; }
+
+/* Çamaşırın yolculuğu: geniş ekranda sabitlenen, yana kayan süreç */
+#ust .jr { display: flex; align-items: center; box-sizing: border-box; height: 100vh; height: 100svh; padding: 76px 0 24px; overflow: hidden; }
+#ust .jr > .wrap { width: 100%; }
+#ust .jr .sec-head { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: 40px; align-items: end; max-width: none; }
+#ust .jr .sec-head .eyebrow { grid-column: 1 / -1; }
+#ust .jr .sec-head .h2 { grid-column: 1; }
+#ust .jr .sec-head .sec-p { grid-column: 2; margin-top: 0; }
+#ust .jr-track { position: relative; width: max-content; margin-top: clamp(28px, 5vh, 64px); padding-top: 46px; will-change: transform; }
+#ust .jr .steps { position: relative; display: flex; gap: 24px; margin: 0; }
+#ust .jr .step { position: relative; flex: none; width: clamp(260px, 22vw, 330px); }
+#ust .jr .step-cta { width: clamp(280px, 24vw, 360px); }
+#ust .jr .st-ph { display: block; height: clamp(140px, 24vh, 230px); margin: 0; overflow: hidden; overflow: clip; background: var(--navy); }
+#ust .jr .st-ph img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.12); transition: transform 1.2s cubic-bezier(0.2, 0.7, 0.2, 1); }
+#ust .jr .step.on .st-ph img { transform: scale(1); }
+#ust .jr .st-ph ~ .tile { display: none; }
+#ust .jr .tile { width: 100%; height: clamp(140px, 24vh, 230px); background: var(--navy); transition: background-color .6s; }
+#ust .jr .tile svg { stroke: #FFFFFF; }
+#ust .jr .tile .wh { fill: var(--navy); transition: fill .6s; }
+#ust .jr .step-n { margin-top: 18px; font-size: clamp(40px, 5.4vh, 56px); line-height: 1.2; transition: color .6s; }
+#ust .jr .step.on .step-n { color: var(--green-t); }
+#ust .jr .step-cta a { min-height: 0; height: calc(clamp(140px, 24vh, 230px) + 150px); }
+/* Ray, duraklar ve ilerleyen nokta */
+#ust .jr-rail { position: absolute; left: 0; right: 0; top: 16px; height: 2px; background: var(--line); }
+#ust .jr-fill { position: absolute; left: 0; top: 0; height: 100%; width: 0; background: var(--green); }
+#ust .jr-dot { position: absolute; left: -11px; top: -10px; width: 22px; height: 22px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 6px rgba(0, 204, 153, 0.22); }
+#ust .jr .step:not(.step-cta)::before { content: ""; position: absolute; left: 0; top: -37px; width: 10px; height: 10px; border: 2px solid var(--navy); border-radius: 50%; background: #FFFFFF; transition: background-color .4s, border-color .4s; }
+#ust .jr .step.on::before { background: var(--green); border-color: var(--green); }

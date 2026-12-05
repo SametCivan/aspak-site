@@ -260,44 +260,11 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-behavior: 
 #ust .since-l li { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); column-gap: 20px; align-items: baseline; padding: 18px 0; border-bottom: 1px solid rgba(7, 38, 53, 0.35); font-size: 14px; line-height: 20px; }
 #ust .since-l b { font-size: 18px; line-height: 24px; font-weight: 600; letter-spacing: -0.03em; }
 #ust .zoom { overflow: hidden; overflow: clip; }
-@keyframes kb {
-  from { scale: 1; }
-  to { scale: 1.12; }
-}
-@keyframes grow {
-  from { scale: 1.24; }
-  to { scale: 1; }
-}
-@keyframes unfold {
-  from { clip-path: inset(9% 11% 9% 11%); }
-  to { clip-path: inset(0% 0% 0% 0%); }
-}
-@keyframes up {
-  from { opacity: 0; translate: 0 26px; }
-  to { opacity: 1; translate: 0 0; }
-}
-@media (prefers-reduced-motion: no-preference) {
-  #ust .hero-bg { animation: kb 24s ease-in-out infinite alternate; }
-  #ust .hero-in > * { animation: up 1s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
-  #ust .hero-in > :nth-child(2) { animation-delay: .12s; }
-  #ust .hero-in > :nth-child(3) { animation-delay: .24s; }
-  #ust .hero-in > :nth-child(4) { animation-delay: .4s; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
   #ust .zoom img, #ust .bigfig img, #ust .seal img { transition: transform 1s cubic-bezier(0.2, 0.7, 0.2, 1); }
   #ust .zoom:hover img, #ust .bigfig:hover img { transform: scale(1.06); }
   #ust .seal:hover img { transform: scale(1.34); }
 }
-@supports (animation-timeline: view()) {
-  @media (prefers-reduced-motion: no-preference) {
-    #ust .bigfig { animation: unfold linear both; animation-timeline: view(); animation-range: entry 10% cover 50%; }
-    #ust .bigfig img, #ust .zoom img { animation: grow linear both; animation-timeline: view(); animation-range: entry 0% cover 55%; }
-  }
-}
-#ust.js .rv { opacity: 0; translate: 0 32px; transition: opacity .9s cubic-bezier(0.2, 0.7, 0.2, 1), translate .9s cubic-bezier(0.2, 0.7, 0.2, 1); transition-delay: var(--d, 0s); }
-#ust.js .rv.in { opacity: 1; translate: 0 0; }
-#ust.js.nov .bigfig { clip-path: inset(9% 11% 9% 11%); transition: clip-path 1.4s cubic-bezier(0.2, 0.7, 0.2, 1); }
-#ust.js.nov .bigfig.in { clip-path: inset(0% 0% 0% 0%); }
-#ust.js.nov .bigfig img, #ust.js.nov .zoom img { scale: 1.24; transition: scale 1.6s cubic-bezier(0.2, 0.7, 0.2, 1), transform 1s cubic-bezier(0.2, 0.7, 0.2, 1); }
-#ust.js.nov .bigfig.in img, #ust.js.nov .zoom.in img { scale: 1; }
 @media (max-width: 1100px) {
   #ust .nav, #ust .hdr .lang { display: none; }
   #ust .hdr-in { justify-content: space-between; gap: 16px; }
@@ -365,9 +332,11 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-behavior: 
 .elementor-section:has(#ust) > .elementor-container { max-width: none !important; }
 .elementor-column:has(#ust) > .elementor-widget-wrap { padding: 0 !important; }
 </style>
+<link rel="stylesheet" href="css/hareket.css" />
 <div class="pg" id="ust" lang="tr">
 
 <header class="hdr">
+  <div class="prog" aria-hidden="true"><span></span></div>
   <div class="wrap hdr-in">
     <a class="logo" href="#ust"><svg viewBox="0 0 400 139.34" role="img" aria-label="Aspak Bodrum, ana sayfa" xmlns="http://www.w3.org/2000/svg"><path fill="#FFFFFF" d="M369.32,82.3c.96-1.44,2.35-.73,3.67-1.39.8-.4.57-2.03-.17-2.76l-17.75-17.63-3.76,2.68.03,14.11c.01,5.35,7.29,3.03,7.25,4.96l-21.72.06c.36-.6,1.2-1.04,1.8-1.01,2.85.14,4.58-1.75,4.58-4.51l-.04-34.76c0-5.65-7.1-3.05-7.08-5.13l22.09-.08c-.88,2-2.43.89-3.64,1.42-2.14.15-3.3,2.01-3.29,4.11l.08,17.58c7.42-5.86,13.9-11.32,20.54-17.48.5-.47,1.01-1.93.94-2.55-.28-2.43-5.27-1.33-4.7-2.99l17.25-.23c.26,0,1.09.74.91.88l-.8.62c-3.4-.09-5.85,1.61-8.26,3.68l-16.14,13.94,21.38,21.25c3.47,3.45,7.08,3.82,12.15,4.98-8.68.74-16.53.38-25.31.26Z"/><path fill="#FFFFFF" d="M257.76,77.37c-.03,5.16,7.11,2.76,7.15,4.87-7.36.24-14.4.29-22.23-.03-.37-1.66,6.95.44,6.95-5.49l-.02-34.1c0-1.13-.59-2.98-1.31-3.53-.89-.69-2.65-1.08-3.89-1.18l-1.15-.09c-.18-.01-.25-.34-.18-.51.07-.15.73-.49,1.01-.48l20.59.04c8.99.02,19.59,4.05,18.95,14.44-.71,11.59-16.28,13.39-25.8,11.87l-.08,14.19ZM274.76,49.35c-.09-4.45-2.32-7.92-6.47-9.15-3.37-1-6.96-1.04-10.48-.86l-.05,21.02c4.84,1.69,10.47,1.15,14.39-2.41,2.36-2.14,2.68-5.25,2.61-8.59Z"/><path fill="#FFFFFF" d="M233.62,80.93c-5.25,2.73-11.17,3.21-16.88,2.2-5.82-1.03-8.75-3.47-11.89-.66l-.58-13.34c-.02-.37.96-1,1.25-.82,1.77,1.07.95,10.34,11.16,12.57,6.65,1.45,15.22.46,15.84-7.06.23-2.83-1.33-5.55-3.97-7.05-4.25-2.42-8.58-4.37-13.12-6.31-6.49-2.77-12.9-6.52-11.83-14.42.44-3.24,2.76-6.28,6.18-7.94,11.9-5.8,21.88,1.29,24.02-.67.71-.65,1.39-1.95,2.33-1.38l.16,12.24c0,.29-.26,1.08-.41,1.34-.19.34-1.44-.18-1.5-.58-.43-2.65-1.68-5.98-3.87-7.78-4.59-3.78-11.07-4.59-16.28-1.84-2.21,1.17-3.36,3.64-3.39,5.86-.04,2.35,1.53,4.6,3.84,5.85,4.65,2.52,9.33,4.49,14.2,6.64,3.61,1.59,7.47,3.31,9.71,6.73,3.71,5.68,1.2,13.2-4.98,16.41Z"/><path fill="#FFFFFF" d="M179.85,66.53l-20.27-.03-4.15,10.42c-.28.71.14,2.52.63,3.03,1.99,2.1,5.69.43,4.88,2.45l-17.29-.17c2.49-1.95,5.38-1.06,6.61-3.66l5.3-11.14,14.52-32.48c.86-.26,2.02-.27,2.91-.03l21.14,42.15c1.55,3.09,3.86,3.18,7.21,5.12-7.61.35-14.45.26-21.76.17-.6-1.9,2.59-.38,4.78-2.32.66-.58.76-2.67.36-3.49l-4.87-10.03ZM178.71,64.07l-9.61-19.33-8.51,19.38,18.12-.05Z"/><path fill="#FFFFFF" d="M314.84,66.55h-20.11c-1.11,2.95-6.2,11.35-3.47,13.67,1.3,1.1,3.49.37,5.02,1.97-6.14.29-11.63.4-17.82-.07,3.96-1.59,6.36-2.35,7.98-5.93l18.6-41.02c.22-.48,1.98-.7,2.41-.36s.85,1.03,1.26,1.87l19.51,39.78c1.67,3.41,4.01,4.13,7.92,5.71-7.03.41-13.35.25-20.39.18-.87-.44-.92-.86.26-.84,1.14-.31,2.38-.69,2.97-1.15.78-.6,1.04-2.55.65-3.41l-4.78-10.41ZM313.52,64.03c-3.24-6.94-6-12.82-9.5-19.15l-8.45,19.19,17.95-.04Z"/><path fill="#FFFFFF" d="M329.44,115.5l-.23-9.66-7.75,12.03-7.64-11.69c-.04,4.34-1.48,10.45,2.23,11.41l-5.41-.04c2.84-.33,2.07-8.33,2.06-11.18,0-1.84-.59-2.4-2.18-3.22,1.74-.12,3.76-.11,5.32.1l6.67,10.66,6.8-10.74,5.47-.02-2.37,1.1-.14,10.81c-.01.98.9,1.89,1.9,2.49h-6.75c.75-.43,2.03-1.38,2.02-2.06Z"/><path fill="#FFFFFF" d="M218.26,116.39c-1.59.95-3.51,1.26-5.2,1.25l-9.09-.05c.85-.55,1.81-1.38,1.81-2.06l.03-10.17c0-.41-.22-1.3-.55-1.44l-1.77-.71c2.31.28,16.94-1.79,15.18,3.94-.41,1.34-2.11,1.79-3.7,2.49l2.11.76c1.06.38,2.29,1.29,2.58,2.27.34,1.14-.11,2.95-1.4,3.72ZM215.85,106.59c-.06-3.14-4.58-3.17-7.19-2.83l.06,5.53c2.38.21,7.18.43,7.12-2.71ZM215.37,116.03c1.04-.45,1.41-2.5,1.12-3.37-.95-2.83-5.35-2.46-7.9-2.35l.13,6.15c2.29.42,4.31.59,6.66-.43Z"/><path fill="#FFFFFF" d="M281.29,117.54c-2.33-1.59-5.7-8.1-7.9-6.57-.16,2.67-1.16,5.53,1.78,6.6h-6.76c1.3-.68,2.09-1.33,2.09-2.55v-10.11c0-.61-1.24-1.22-2.13-1.72,2.23.1,16.77-1.61,14.59,4.47-.58,1.61-2.26,2.29-4.16,3.01l3.83,4.66c.71.86,1.95,1.63,2.86,2.23l-4.19-.03ZM279.84,106.99c.03-.71-.59-2.17-1.28-2.52-1.71-.88-3.63-.98-5.31-.5l.08,6.02c2.73.21,6.37-.13,6.51-3.01Z"/><path fill="#FFFFFF" d="M257.72,117.27c-4.07.6-7.95.29-11.5.29.92-.56,1.64-1.32,1.65-2.01l.1-10.26c0-.8-.8-1.47-1.82-2.12,4.79.01,16.84-1.45,18.37,5.64.87,4.06-2.52,7.83-6.78,8.47ZM259.2,115.08c3.05-2.57,2.76-7.44-.17-9.74-2.42-1.9-5.45-2.12-8.22-1.35l.06,12.48c2.89.54,5.91.65,8.33-1.39Z"/><path fill="#FFFFFF" d="M241.84,112.08c-1.51,6.29-10.07,6.71-14.38,4.37-2.61-1.41-4.08-3.92-3.91-6.62s1.86-4.96,4.61-6.1c3.9-1.61,8.51-1.34,11.81,1.5,2.01,1.73,2.47,4.32,1.86,6.84ZM237.38,115.03c2.07-2.9,1.98-7.37-.38-10-2.05-2.3-6.33-1.98-8.38.05-1.83,1.8-2.02,4.49-1.6,6.81.44,2.49,1.95,4.22,4.01,4.9s4.8.43,6.36-1.76Z"/><path fill="#FFFFFF" d="M302.1,103.14l4.9.02c-.83.55-1.98,1.38-1.98,2.07v7.01c.02,3.39-2.45,5.45-5.79,5.5-3.03.05-8.85.3-8.86-4.38v-8.15c-.02-.7-1.19-1.55-2.03-2.12l6.86.04c-.63.43-1.95,1.16-1.95,1.76l.03,8.69c.01,3.69,5.99,4.11,8.98,2.39.89-.51,1.62-2.42,1.63-3.65l.05-7.05c0-.56-.78-1.35-1.84-2.15Z"/><path fill="#FFFFFF" d="M95.09,125.12c-27.46,12.18-58.92,3.8-76.76-19.95C4.52,86.78,2.09,61.75,12.64,41.1,21.8,23.18,39.04,11.12,58.75,7.8c28.12-4.73,55.67,9.63,67.72,35.47,14.51,31.13-.52,68.17-31.37,81.85ZM124.33,93.06c9.75-21.13,6.06-45.48-8.94-62.86C92.59,3.78,52.52,2.09,27.07,25.74,5.45,45.83,2,79.22,19.64,103.2c9.94,13.51,24.57,22.43,41.35,24.76,26.48,3.68,52.24-10.85,63.34-34.89Z"/><path fill="#FFFFFF" d="M40.18,75.18l-4.55,11.78c-.4,1.04-.2,3.01.53,3.9.6.72,2.23,1.2,3.41,1.4l1.45.25c.3.05-.22,1.3-.61,1.3l-13.25.1c-.33,0-1.1-.37-1.37-.53-2.24-1.31,4.24-.32,5.9-4.49l18.29-45.83c1.52-.29,3.24-.31,4.77.1l18.5,38.06c3.13,6.43,8.45,10.75,15.74,11.56,4.13.46,8.62.24,12.23-2.09,2.92-1.87,3.81-5.23,3.64-8.58-.48-9.39-17.5-11.66-25.72-18.06-4.59-3.58-6.26-10.06-2.84-15.03,4.54-6.6,16.07-7.5,23.56-5.81l7.54,1.71.17,10.3c0,.4-.88.88-1.1.73-1.67-1.14-.14-4.88-4.89-8.47-4.68-3.54-11.15-4.15-16.28-1.2-2.45,1.41-3.3,4.04-3.26,6.63s1.53,5.1,4.13,6.36l9.72,4.71c3.87,1.87,7.71,3.64,11.19,6.08,4.99,3.5,6.59,9.42,4.36,15.18-4.6,11.89-24.22,11.06-34.28,7.64-6.23-2.12-10.4-6.6-13.2-12.27l-2.68-5.44h-21.14ZM60.32,72.82l-10.47-21.98-8.9,21.88,19.36.1Z"/></svg></a>
     <nav class="nav" aria-label="Ana menü">
@@ -495,24 +464,28 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-behavior: 
         <p class="step-d">Planlanan günde tesisinizden alınır. Tekstil sayılarak teslim alınır.</p>
       </li>
       <li class="step">
+        <figure class="st-ph"><img src="img/aspak-36.webp" width="1707" height="2560" alt="" loading="lazy" decoding="async" /></figure>
         <div class="tile" aria-hidden="true"><svg viewBox="0 0 64 64"><rect x="12" y="8" width="40" height="48" rx="3" /><path d="M12 19h40M38 13.5h8" /><circle cx="19" cy="13.500" r="1.500" /><circle cx="32" cy="37" r="12" /><path class="acc" d="M22.500 38c3-3 6 3 9.500 0s6.500 3 9.500 0" /></svg></div>
         <p class="step-n">02</p>
         <h3 class="step-h">Yıkama</h3>
         <p class="step-d">Tekstil türüne özel program ve sıcaklık. Yıkama suyu ters ozmozdan geçirilir.</p>
       </li>
       <li class="step">
+        <figure class="st-ph"><img src="img/aspak-37.webp" width="1920" height="1280" alt="" loading="lazy" decoding="async" /></figure>
         <div class="tile" aria-hidden="true"><svg viewBox="0 0 64 64"><rect x="12" y="8" width="40" height="48" rx="3" /><path d="M12 19h40M18 13.500h8" /><circle cx="32" cy="37" r="12" /><path class="acc" d="M27 43c-2-3 2-5 0-8s2-5 0-8M32 43c-2-3 2-5 0-8M37 43c-2-3 2-5 0-8" /></svg></div>
         <p class="step-n">03</p>
         <h3 class="step-h">Kurutma</h3>
         <p class="step-d">Kumaşa zarar vermeden, ideal nemde kurutulur.</p>
       </li>
       <li class="step">
+        <figure class="st-ph"><img src="img/aspak-20.webp" width="1920" height="1280" alt="" loading="lazy" decoding="async" /></figure>
         <div class="tile" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M8 44c0-9 5-16 14-16h20c8 0 14 7 14 16z" /><path d="M24 28v-6c0-3 2-5 5-5h17" /><path class="acc" d="M16 51v4M28 51v4M40 51v4M52 51v4" /></svg></div>
         <p class="step-n">04</p>
         <h3 class="step-h">Ütüleme</h3>
         <p class="step-d">Profesyonel ütü hattından geçer.</p>
       </li>
       <li class="step">
+        <figure class="st-ph"><img src="img/aspak-31.webp" width="1920" height="1280" alt="" loading="lazy" decoding="async" /></figure>
         <div class="tile" aria-hidden="true"><svg viewBox="0 0 64 64"><rect x="12" y="39" width="40" height="11" rx="5.500" /><rect x="12" y="28" width="40" height="11" rx="5.500" /><rect class="acc" x="12" y="17" width="40" height="11" rx="5.500" /></svg></div>
         <p class="step-n">05</p>
         <h3 class="step-h">Katlama</h3>
@@ -842,46 +815,9 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-behavior: 
   </div>
 </footer>
 </div>
-<script>
-(function () {
-  var root = document.getElementById('ust');
-  if (!root) return;
-  var hdr = root.querySelector('.hdr');
-  var onScroll = function () { if (hdr) hdr.classList.toggle('solid', window.scrollY > 60); };
-  window.addEventListener('scroll', onScroll, { passive: true });
-  onScroll();
-  var form = root.querySelector('.form');
-  if (form) form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    var lines = ['Merhaba, kurumsal teklif ve ön değerlendirme talebim var.'];
-    Array.prototype.forEach.call(form.querySelectorAll('input, select'), function (el) {
-      if (!el.name || el.type === 'checkbox') return;
-      var val = el.tagName === 'SELECT' ? (el.selectedIndex > 0 ? el.options[el.selectedIndex].text : '') : el.value.trim();
-      if (!val) return;
-      var lab = form.querySelector('label[for="' + el.id + '"]');
-      lines.push((lab ? lab.childNodes[0].textContent.trim() : el.name) + ': ' + val);
-    });
-    var msg = lines.join('\n');
-    window.open('https://wa.me/905306429403?text=' + encodeURIComponent(msg), '_blank', 'noopener');
-  });
-  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (reduce || !('IntersectionObserver' in window)) return;
-  root.classList.add('js');
-  if (!(window.CSS && CSS.supports && CSS.supports('animation-timeline: view()'))) root.classList.add('nov');
-  var io = new IntersectionObserver(function (entries) {
-    entries.forEach(function (en) {
-      if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
-    });
-  }, { rootMargin: '0px 0px -8% 0px', threshold: 0 });
-  var sel = '.sec-head, .intro-h, .intro-b, .steps > li, .rows > li, .rows-foot, .why-items > li, .seal, .band-top, .mach > li, .omur-head, .pillars > li, .since-h, .since-b, .hyg-fig, .hyg-txt, .refs-head, .logos > li, .part-h, .partners > div, .giant-k, .faq, .cta-l, .form, .ftr-c';
-  Array.prototype.forEach.call(root.querySelectorAll(sel), function (el) {
-    var i = Array.prototype.indexOf.call(el.parentNode.children, el);
-    el.style.setProperty('--d', ((i % 4) * 0.08) + 's');
-    el.classList.add('rv');
-    io.observe(el);
-  });
-  Array.prototype.forEach.call(root.querySelectorAll('.bigfig, .zoom'), function (el) { io.observe(el); });
-})();
-</script>
+<script src="js/vendor/gsap.min.js" defer></script>
+<script src="js/vendor/ScrollTrigger.min.js" defer></script>
+<script src="js/vendor/lenis.min.js" defer></script>
+<script src="js/site.js" defer></script>
 </body>
 </html>
