@@ -44,26 +44,61 @@
     mnav.addEventListener('focusout', function (e) { if (mnav.open && e.relatedTarget && !mnav.contains(e.relatedTarget)) mnav.removeAttribute('open'); });
   }
 
-  /* Kurumsal teklif formu: bilgileri WhatsApp mesajı olarak hazırlar */
+  /* Kurumsal teklif formu: talep teklif.php ile info@ adresine e-posta olarak gider.
+     Gönderilemezse aynı bilgiler WhatsApp'ta hazır mesaj olarak iletilebilir. */
   var form = $('.form');
-  if (form) form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    /* Yalnızca boşluk yazılmış zorunlu alan boş sayılır */
-    var bad = null;
-    $$('input[required]', form).forEach(function (el) {
-      if (el.type !== 'checkbox' && !el.value.trim()) { el.value = ''; if (!bad) bad = el; }
+  if (form) {
+    var son = $('.form-son', form), sonH = $('.form-son-h', form), sonT = $('.form-son-t', form), sonWa = $('.form-son-wa', form);
+    var gonder = $('button[type="submit"]', form), gonderYazi = gonder ? gonder.textContent : '';
+    var mesaj = function () {
+      var lines = ['Merhaba, kurumsal teklif ve ön değerlendirme talebim var.'];
+      $$('input, select', form).forEach(function (el) {
+        if (!el.name || el.type === 'checkbox' || el.name === 'web') return;
+        var val = el.tagName === 'SELECT' ? (el.selectedIndex > 0 ? el.options[el.selectedIndex].text : '') : el.value.trim();
+        if (!val) return;
+        var lab = form.querySelector('label[for="' + el.id + '"]');
+        lines.push((lab ? lab.childNodes[0].textContent.trim() : el.name) + ': ' + val);
+      });
+      return 'https://wa.me/905306429403?text=' + encodeURIComponent(lines.join('\n'));
+    };
+    var goster = function (ok) {
+      sonWa.href = mesaj();
+      if (ok) {
+        sonH.textContent = 'Talebiniz alındı.';
+        sonT.textContent = 'Ekibimiz en kısa sürede sizi arayacak. İsterseniz aynı bilgileri WhatsApp’tan da iletebilirsiniz.';
+        form.classList.add('form-tamam');
+      } else {
+        sonH.textContent = 'Talebiniz şu an e-postayla iletilemedi.';
+        sonT.textContent = 'Aşağıdaki düğmeyle bilgilerinizi WhatsApp’tan gönderebilir ya da 0530 642 94 03 numarasından bizi arayabilirsiniz.';
+      }
+      son.classList.toggle('form-son-hata', !ok);
+      son.hidden = false;
+      son.focus();
+    };
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      /* Yalnızca boşluk yazılmış zorunlu alan boş sayılır */
+      var bad = null;
+      $$('input[required]', form).forEach(function (el) {
+        if (el.type !== 'checkbox' && !el.value.trim()) { el.value = ''; if (!bad) bad = el; }
+      });
+      if (bad) { bad.reportValidity(); return; }
+      if (gonder.disabled) return;
+      gonder.disabled = true;
+      gonder.textContent = 'Gönderiliyor…';
+      son.hidden = true;
+      var bitti = false, sure = setTimeout(function () { if (!bitti) { bitti = true; gonder.disabled = false; gonder.textContent = gonderYazi; goster(false); } }, 15000);
+      fetch('teklif.php', { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } })
+        .then(function (r) { return r.ok ? r.json() : { ok: false }; })
+        .catch(function () { return { ok: false }; })
+        .then(function (d) {
+          if (bitti) return;
+          bitti = true; clearTimeout(sure);
+          gonder.disabled = false; gonder.textContent = gonderYazi;
+          goster(!!(d && d.ok));
+        });
     });
-    if (bad) { bad.reportValidity(); return; }
-    var lines = ['Merhaba, kurumsal teklif ve ön değerlendirme talebim var.'];
-    $$('input, select', form).forEach(function (el) {
-      if (!el.name || el.type === 'checkbox') return;
-      var val = el.tagName === 'SELECT' ? (el.selectedIndex > 0 ? el.options[el.selectedIndex].text : '') : el.value.trim();
-      if (!val) return;
-      var lab = form.querySelector('label[for="' + el.id + '"]');
-      lines.push((lab ? lab.childNodes[0].textContent.trim() : el.name) + ': ' + val);
-    });
-    window.open('https://wa.me/905306429403?text=' + encodeURIComponent(lines.join('\n')), '_blank', 'noopener');
-  });
+  }
 
   /* Kapaktaki çamaşır makinesi: kendiliğinden çalışmaz, makineye basınca kapağı açılıp su dökülür */
   var mkEl = $('#makine');
