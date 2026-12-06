@@ -568,3 +568,18 @@ html.lb-open { overflow: hidden; }
 
 /* Makine listesi başlığı (kalite bölümü, sol sütun) */
 #ust .qual-l > .park-h { margin-top: 36px; }
+
+/* Çerez bildirimi (yalnızca Analytics kimliği tanımlıyken çıkar) */
+#ust .cerez { position: fixed; left: max(16px, env(safe-area-inset-left, 0px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); z-index: 95; display: flex; align-items: center; gap: 14px 24px; max-width: 640px; margin-right: 16px; padding: 16px 18px; border: 1px solid var(--line-2); border-radius: var(--r); background: #FFFFFF; box-shadow: 0 12px 32px rgba(0, 41, 65, .16); }
+#ust .cerez p { margin: 0; font-size: 14px; line-height: 1.5; color: var(--ink); }
+#ust .cerez p a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+#ust .cerez-b { display: flex; flex: none; gap: 8px; }
+#ust .cerez .btn { height: 44px; padding: 0 18px; }
+#ust .ftr-bar p:last-child { display: flex; flex-wrap: wrap; column-gap: 22px; }
+#ust .ftr-bar .cerez-ac { display: inline-flex; align-items: center; min-height: 44px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; cursor: pointer; }
+#ust .ftr-bar .cerez-ac:hover { color: #FFFFFF; }
+@media (max-width: 699px) {
+  #ust .cerez { right: max(12px, env(safe-area-inset-right, 0px)); left: max(12px, env(safe-area-inset-left, 0px)); margin-right: 0; flex-direction: column; align-items: stretch; }
+  #ust .cerez-b > .btn { flex: 1; }
+}
+#ust .cerez[hidden], #ust .ftr-bar .cerez-ac[hidden] { display: none; }

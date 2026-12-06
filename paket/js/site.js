@@ -124,6 +124,61 @@
     });
   }
 
+  /* Çerez izni: Google Analytics yalnızca "Kabul et" denirse yüklenir. Kimlik boşken bildirim hiç çıkmaz.
+     Tercih yalnızca bu tarayıcıda, bir yıl saklanır; alt şeritteki "Çerez tercihleri" ile değiştirilir. */
+  var GA_ID = 'G-4G066MGCX5';
+  if (GA_ID) {
+    var CK = 'aspak-cerez', cBar = null;
+    var oku = function () {
+      try { var v = JSON.parse(localStorage.getItem(CK) || 'null'); return v && Date.now() - v.t < 365 * 864e5 ? v.c : null; } catch (err) { return null; }
+    };
+    var gaYukle = function () {
+      if (window.gtag) { window.gtag('consent', 'update', { analytics_storage: 'granted' }); return; }
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { window.dataLayer.push(arguments); };
+      window.gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted' });
+      window.gtag('js', new Date());
+      window.gtag('config', GA_ID);
+      var sc = document.createElement('script');
+      sc.async = true;
+      sc.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+      document.head.appendChild(sc);
+    };
+    /* Reddedilirse daha önce bırakılmış Analytics çerezleri de silinir */
+    var gaSil = function () {
+      if (window.gtag) window.gtag('consent', 'update', { analytics_storage: 'denied' });
+      var host = location.hostname.replace(/^www\./, '');
+      var gecmis = new Date(0).toUTCString();
+      document.cookie.split(';').forEach(function (c) {
+        var n = c.split('=')[0].trim();
+        if (!/^_ga/.test(n)) return;
+        ['', '; domain=' + host, '; domain=.' + host].forEach(function (d) { document.cookie = n + '=; expires=' + gecmis + '; path=/' + d; });
+      });
+    };
+    var karar = function (c) {
+      try { localStorage.setItem(CK, JSON.stringify({ c: c, t: Date.now() })); } catch (err) { /* kaydedilemezse bir sonraki ziyarette yine sorulur */ }
+      cBar.hidden = true;
+      if (c === 'evet') gaYukle(); else gaSil();
+    };
+    var cAc = function (odak) {
+      if (!cBar) {
+        cBar = document.createElement('div');
+        cBar.className = 'cerez';
+        cBar.setAttribute('role', 'region');
+        cBar.setAttribute('aria-label', 'Çerez tercihi');
+        cBar.innerHTML = '<p>Sitemizin nasıl kullanıldığını anlamak için, izin verirseniz Google Analytics çerezlerini kullanıyoruz. Reddederseniz site aynı şekilde çalışır. <a href="kvkk.html#cerez">Ayrıntılar</a></p>' +
+          '<div class="cerez-b"><button type="button" class="btn btn-n" data-c="hayir">Reddet</button><button type="button" class="btn btn-n" data-c="evet">Kabul et</button></div>';
+        cBar.addEventListener('click', function (e) { var b = e.target.closest('button[data-c]'); if (b) karar(b.getAttribute('data-c')); });
+        root.appendChild(cBar);
+      }
+      cBar.hidden = false;
+      if (odak) cBar.querySelector('button').focus();
+    };
+    var secim = oku();
+    if (secim === 'evet') gaYukle(); else if (secim !== 'hayir') cAc(false);
+    $$('.cerez-ac').forEach(function (b) { b.hidden = false; b.addEventListener('click', function () { cAc(true); }); });
+  }
+
   /* Bölümler kısa bir kaymayla belirir. Kapak girişi CSS ile yapılır (hareket.css).
      Hareket azaltma açıksa sayfa sabit kalır; ilk ekranda görünenler hiç gizlenmez. */
   if (reduce || !('IntersectionObserver' in window)) return;
