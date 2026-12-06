@@ -122,6 +122,7 @@ html.mnav-open #ust .prog { opacity: 0; }
 #ust .hero .h1 { max-width: 15ch; font-size: clamp(34px, 1.9vw + 16px, 48px); }
 #ust .hero .h1 span { color: var(--blue); }
 #ust .hero-p { max-width: 52ch; margin-top: 18px; font-size: 17px; line-height: 1.6; color: rgba(255, 255, 255, .8); }
+#ust .hero-n { max-width: 52ch; margin-top: 14px; padding-left: 14px; border-left: 2px solid var(--blue); font-size: 15px; line-height: 1.55; color: #FFFFFF; }
 #ust .hero-b { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
 #ust .hero-obj { grid-column: 2; grid-row: 2; align-self: end; justify-self: center; width: min(270px, 100%, 38vh); width: min(270px, 100%, 38svh); margin: 14px 0 44px; }
 #ust .hero-obj .mk { width: 100%; }
@@ -454,6 +455,7 @@ html.lb-open { overflow: hidden; }
   #ust .hero .h1 { order: 3; max-width: 14ch; }
   #ust .hero-obj { order: 4; align-self: auto; justify-self: center; width: min(220px, 58vw, 32vh); width: min(220px, 58vw, 32svh); margin: 16px 0 52px; }
   #ust .hero-p { order: 5; margin-top: 0; font-size: 17px; }
+  #ust .hero-n { order: 5; font-size: 14px; }
   #ust .hero-b { order: 6; margin-top: 22px; padding-bottom: 32px; }
   #ust .facts-g { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   #ust .facts-g > div:nth-child(3) { padding-left: 0; border-left: 0; }
