@@ -23,7 +23,7 @@ RewriteRule ^wp-sitemap.*\.xml$ /sitemap.xml [R=301,L]
 RewriteRule ^(comments/)?feed/?$ / [R=301,L]
 </IfModule>
 
-# Tarayıcı önbelleği: sayfalar her seferinde yenilenir. Stil ve betik adresleri sürüm ekli (?v=3),
+# Tarayıcı önbelleği: sayfalar her seferinde yenilenir. Stil ve betik adresleri sürüm ekli (?v=4),
 # değişince sürüm artırılır; bu yüzden onlar da görsel ve yazı tipleri gibi uzun süre saklanır.
 <IfModule mod_expires.c>
 ExpiresActive On
