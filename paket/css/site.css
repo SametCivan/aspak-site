@@ -546,7 +546,7 @@ html.lb-open { overflow: hidden; }
   #ust .form { padding: 20px; }
   #ust .ftr-g { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 20px; }
   #ust .ftr-c:last-child { grid-column: 2; }
-  #ust .ftr-g > .ftr-c:nth-child(3) { display: none; }
+  #ust .ftr-g > .ftr-c:nth-child(2) { display: none; }
   #ust .ftr-c li a { min-height: 44px; }
   #ust .ftr-bar { flex-direction: column; align-items: flex-start; }
 }
@@ -583,3 +583,55 @@ html.lb-open { overflow: hidden; }
   #ust .cerez-b > .btn { flex: 1; }
 }
 #ust .cerez[hidden], #ust .ftr-bar .cerez-ac[hidden] { display: none; }
+
+/* Hizmet ve bölge sayfaları */
+#ust .yz ol { margin-top: 10px; padding-left: 22px; list-style: decimal; }
+#ust .yz ol li + li { margin-top: 6px; }
+#ust .yz li b { font-weight: 600; color: var(--ink); }
+#ust .hz .yz-d > div { grid-template-columns: 170px minmax(0, 1fr); }
+#ust .hz-f { margin-top: 24px; }
+#ust .hz-f img { display: block; width: 100%; height: auto; border-radius: var(--r); }
+#ust .hz-f figcaption { margin-top: 8px; font-size: 13px; line-height: 1.4; color: var(--mute); }
+#ust .hz .plan { margin-top: 44px; }
+#ust .hz .plan p { margin-top: 0; color: var(--ink); }
+#ust .hz-n { margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--line); }
+#ust .hz-n p { margin: 0; font-size: 14px; font-weight: 600; color: var(--ink); }
+#ust .hz-n ul { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; padding: 0; list-style: none; }
+#ust .hz-n li + li { margin-top: 0; }
+#ust .hz-n a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border: 1px solid var(--line-2); border-radius: var(--r); font-size: 14px; color: var(--navy); text-decoration: none; }
+#ust .hz-n a:hover { border-color: var(--navy); }
+#ust .ftr-h2 { margin-top: 24px; }
+#ust .faq p a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+@media (max-width: 559px) {
+  #ust .hz .yz-d > div { grid-template-columns: minmax(0, 1fr); row-gap: 2px; }
+}
+#ust .hz .plan .btn { text-decoration: none; }
+
+/* Üst menü: Hizmetler açılır paneli */
+#ust .pnav-d { position: relative; }
+#ust .pnav-b { display: flex; align-items: center; gap: 4px; height: 44px; padding: 0 9px 0 11px; border: 0; border-radius: var(--r); background: none; font: inherit; font-size: 15px; font-weight: 500; color: var(--ink); cursor: pointer; transition: background-color .15s ease; }
+#ust .pnav-b:hover, #ust .pnav-d.on .pnav-b { background: var(--tint); }
+#ust .pnav-b .ic { width: 14px; height: 14px; stroke-width: 2; transition: transform .2s ease; }
+#ust .pnav-d.on .pnav-b .ic { transform: rotate(180deg); }
+#ust .pnav-m { position: absolute; left: -8px; top: 100%; z-index: 110; display: none; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: 8px 28px; width: 560px; margin-top: 8px; padding: 20px 22px 18px; border: 1px solid var(--line-2); border-radius: var(--r); background: #FFFFFF; box-shadow: 0 16px 36px rgba(0, 41, 65, .14); }
+#ust .pnav-m::before { content: ""; position: absolute; left: 0; right: 0; top: -10px; height: 10px; }
+#ust .pnav-d.on .pnav-m { display: grid; }
+#ust .pnav-h { margin: 0 0 6px; font-size: 13px; font-weight: 500; color: var(--mute); }
+#ust .pnav-m ul { margin: 0; padding: 0; list-style: none; }
+#ust .pnav-m li + li { margin-top: 2px; }
+#ust .pnav-m a { display: flex; align-items: center; height: auto; min-height: 40px; margin: 0 -10px; padding: 6px 10px; font-size: 15px; font-weight: 600; color: var(--navy); }
+#ust .pnav-m li span { display: block; margin: -6px 0 6px; font-size: 13px; line-height: 1.4; color: var(--mute); }
+#ust .pnav-m .pnav-c + .pnav-c { padding-left: 24px; border-left: 1px solid var(--line); }
+#ust .pnav-m .pnav-c + .pnav-c a { font-weight: 500; }
+#ust .pnav a[aria-current="page"], #ust .pnav-d:has([aria-current="page"]) .pnav-b { background: var(--tint); }
+#ust .pnav-m a[aria-current="page"] { background: var(--tint); }
+@media (max-width: 1199px) {
+  #ust .pnav-b { padding: 0 6px 0 8px; font-size: 14px; }
+}
+/* Telefon menüsü: hizmetler en üstte, bölgeler yan yana */
+#ust .mnav-h { margin: 18px 0 2px; font-size: 13px; font-weight: 500; color: var(--mute); }
+#ust .mnav-h:first-child { margin-top: 12px; }
+#ust .mnav-z { display: flex; flex-wrap: wrap; gap: 8px; padding: 8px 0 4px; }
+#ust .mnav-p .mnav-z li a { min-height: 44px; padding: 0 12px; border: 1px solid var(--line-2); border-bottom: 1px solid var(--line-2); border-radius: var(--r); font-size: 15px; }
+#ust .mnav-p a[aria-current="page"] { color: var(--navy); box-shadow: inset 3px 0 0 var(--coral); padding-left: 12px; }
+#ust .mnav-p .mnav-z a[aria-current="page"] { box-shadow: none; padding-left: 12px; border-color: var(--navy); background: var(--tint); }

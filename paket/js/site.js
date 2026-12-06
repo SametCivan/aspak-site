@@ -44,6 +44,22 @@
     mnav.addEventListener('focusout', function (e) { if (mnav.open && e.relatedTarget && !mnav.contains(e.relatedTarget)) mnav.removeAttribute('open'); });
   }
 
+  /* Üst menüdeki Hizmetler paneli: fareyle üzerine gelince ya da tıklayınca açılır;
+     dışarı tıklayınca, fare uzaklaşınca, Esc ile ya da odak çıkınca kapanır */
+  var pd = $('.pnav-d');
+  if (pd) {
+    var pb = $('.pnav-b', pd), pT = 0;
+    var fare = window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)');
+    var pAc = function (ac) { clearTimeout(pT); pd.classList.toggle('on', ac); pb.setAttribute('aria-expanded', ac ? 'true' : 'false'); };
+    pd.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse' && fare && fare.matches) pAc(true); });
+    pd.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse' && pd.classList.contains('on')) { clearTimeout(pT); pT = setTimeout(function () { if (!pd.contains(document.activeElement) || document.activeElement === pb) pAc(false); }, 180); } });
+    /* Fareyle üzerine gelince zaten açılır; tıklama onu kapatmasın. Klavye ve dokunmada aç/kapa yapar. */
+    pb.addEventListener('click', function (e) { if (e.detail > 0 && fare && fare.matches) pAc(true); else pAc(!pd.classList.contains('on')); });
+    document.addEventListener('click', function (e) { if (pd.classList.contains('on') && !pd.contains(e.target)) pAc(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && pd.classList.contains('on')) { pAc(false); pb.focus(); } });
+    pd.addEventListener('focusout', function (e) { if (e.relatedTarget && !pd.contains(e.relatedTarget)) pAc(false); });
+  }
+
   /* Kurumsal teklif formu: talep teklif.php ile info@ adresine e-posta olarak gider.
      Gönderilemezse aynı bilgiler WhatsApp'ta hazır mesaj olarak iletilebilir. */
   var form = $('.form');
