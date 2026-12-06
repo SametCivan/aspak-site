@@ -635,3 +635,9 @@ html.lb-open { overflow: hidden; }
 #ust .mnav-p .mnav-z li a { min-height: 44px; padding: 0 12px; border: 1px solid var(--line-2); border-bottom: 1px solid var(--line-2); border-radius: var(--r); font-size: 15px; }
 #ust .mnav-p a[aria-current="page"] { color: var(--navy); box-shadow: inset 3px 0 0 var(--coral); padding-left: 12px; }
 #ust .mnav-p .mnav-z a[aria-current="page"] { box-shadow: none; padding-left: 12px; border-color: var(--navy); background: var(--tint); }
+
+/* Bölüm başlığının yanında ayrıntı sayfası bağlantısı */
+#ust .head-t .head-a { margin-top: 14px; }
+#ust .head-a a { display: inline-flex; align-items: center; min-height: 44px; font-size: 15px; font-weight: 600; color: var(--navy); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+#ust .head-a a::after { content: "\2192"; margin-left: 8px; text-decoration: none; }
+#ust .head-a a:hover { text-decoration-thickness: 2px; }
