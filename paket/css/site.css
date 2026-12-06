@@ -565,3 +565,6 @@ html.lb-open { overflow: hidden; }
 @media (min-width: 2540px) { #ust { zoom: 1.33; } }
 @media (min-width: 2860px) { #ust { zoom: 1.5; } }
 @media (min-width: 3200px) { #ust { zoom: 1.66; } }
+
+/* Makine listesi başlığı (kalite bölümü, sol sütun) */
+#ust .qual-l > .park-h { margin-top: 36px; }
