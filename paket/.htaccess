@@ -1,0 +1,46 @@
+# Aspak Bodrum statik site (6 Aralık 2026)
+Options -Indexes
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# www ile gelenler www'suz adrese
+RewriteCond %{HTTP_HOST} ^www\.aspakbodrum\.com$ [NC]
+RewriteRule ^(.*)$ https://aspakbodrum.com/$1 [R=301,L]
+
+# /index.html adresi ana sayfanın temiz adresine (/) gider
+RewriteCond %{THE_REQUEST} ^[A-Z]+\s/index\.html[\s?]
+RewriteRule ^index\.html$ / [R=301,L]
+
+# Eski WordPress sayfaları yeni sitedeki karşılıklarına
+RewriteRule ^bize-ulasin/?$ /#ulasin [R=301,NE,L]
+RewriteRule ^kurumsal/?$ /#neden [R=301,NE,L]
+RewriteRule ^hizmetlerimiz-tesisimiz/?$ /galeri.html [R=301,L]
+RewriteRule ^bizimle-calismak-ister-misiniz/?$ /#ulasin [R=301,NE,L]
+RewriteRule ^wp-sitemap.*\.xml$ /sitemap.xml [R=301,L]
+RewriteRule ^(comments/)?feed/?$ / [R=301,L]
+</IfModule>
+
+# Tarayıcı önbelleği: sayfalar her seferinde yenilenir. Stil ve betik adresleri sürüm ekli (?v=3),
+# değişince sürüm artırılır; bu yüzden onlar da görsel ve yazı tipleri gibi uzun süre saklanır.
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType text/html "access plus 0 seconds"
+ExpiresByType text/css "access plus 1 year"
+ExpiresByType application/javascript "access plus 1 year"
+ExpiresByType application/x-javascript "access plus 1 year"
+ExpiresByType text/javascript "access plus 1 year"
+ExpiresByType image/x-icon "access plus 30 days"
+ExpiresByType image/vnd.microsoft.icon "access plus 30 days"
+ExpiresByType image/webp "access plus 30 days"
+ExpiresByType image/jpeg "access plus 30 days"
+ExpiresByType image/png "access plus 30 days"
+ExpiresByType font/woff2 "access plus 1 year"
+</IfModule>
+
+<IfModule mod_headers.c>
+Header always set X-Content-Type-Options "nosniff"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>

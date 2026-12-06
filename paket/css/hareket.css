@@ -1,0 +1,24 @@
+/* Hareket katmanı. Hareket azaltma açıkken (Windows "Animasyon efektleri" kapalı) sayfa sabit ve eksiksiz görünür. */
+
+/* Kapak girişi: yazı satırları sırayla, makine sakin bir kaymayla belirir. CSS ile olduğu için ilk boyamada başlar, titreme olmaz. */
+@media (prefers-reduced-motion: no-preference) {
+  #ust .hero .since, #ust .hero .hero-t > * { animation: mk-gir .4s cubic-bezier(.25, .75, .35, 1) both; }
+  #ust .hero .since { animation-delay: 0s; }
+  #ust .hero .hero-t > :nth-child(1) { animation-delay: .03s; }
+  #ust .hero .hero-t > :nth-child(2) { animation-delay: .06s; }
+  #ust .hero .hero-t > :nth-child(3) { animation-delay: .09s; }
+  #ust .hero .hero-t > :nth-child(4) { animation-delay: .12s; }
+  #ust .hero .hero-obj { animation: mk-gir-2 .55s cubic-bezier(.2, .8, .3, 1) .08s both; }
+}
+@keyframes mk-gir { from { opacity: 0; transform: translateY(12px); } }
+@keyframes mk-gir-2 { from { opacity: 0; transform: translateY(18px); } }
+
+/* Bölümlerin belirmesi (site.js ilk ekranın altındakilere "rv" sınıfını verir) */
+#ust.gs .rv { opacity: 0; transform: translateY(16px); transition: opacity .6s cubic-bezier(.25, .75, .35, 1), transform .6s cubic-bezier(.25, .75, .35, 1); }
+#ust.gs .rv.rv-0 { transform: none; }
+#ust.gs .rv.in { opacity: 1; transform: none; }
+#ust.gs .rv.rv-hemen { transition: none; }
+
+/* Makine fotoğrafları üzerine gelince çok hafif yaklaşır */
+#ust.gs .mach .ph img { transition: transform .6s cubic-bezier(.2, .7, .2, 1); }
+#ust.gs .mach li:hover .ph img { transform: scale(1.035); }
