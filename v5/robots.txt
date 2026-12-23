@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+
+# Kaydırma filminin ara kareleri taranmasın: metinler ve görseller bunlar olmadan da tam görünür.
+# Sayfalarda resim olarak kullanılan kareler açık kalır.
+Disallow: /film/d/0
+Disallow: /film/g/0
+Disallow: /film/g/1
+Disallow: /film/l/
+Disallow: /film/p/
+Allow: /film/d/012.webp
+Allow: /film/d/046.webp
+Allow: /film/d/069.webp
+Allow: /film/g/008.webp
+Allow: /film/g/056.webp
+Allow: /film/g/084.webp
+
+Sitemap: https://aspakbodrum.com/sitemap.xml
