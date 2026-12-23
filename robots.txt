@@ -6,6 +6,9 @@ Allow: /
 Disallow: /film/d/0
 Disallow: /film/t/0
 Disallow: /film/t/1
+Disallow: /film/t/2
+Disallow: /film/t/akis
+Disallow: /film/d/akis
 Disallow: /film/g/
 Disallow: /film/l/
 Disallow: /film/p/
