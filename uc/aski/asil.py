@@ -12,7 +12,9 @@ def yukle(yol):
     for o in b.objects: sc.collection.objects.link(o)
     return {o.name: o for o in b.objects}
 N = yukle(os.environ.get('BORNOZ', 'bornoz.blend')); N.update(yukle('ortuler.blend'))
-for k, o in N.items(): o.location.x += YER['bornoz' if 'bornoz' in k else k] - 3.2
+for k, o in N.items():
+    o.location.x += YER['bornoz' if 'bornoz' in k else k] - 3.2
+    if 'bornoz' in k: o.rotation_euler.z = math.radians(12)      # bakana dönük
 
 # ---------- malzemeler ----------
 class D:
@@ -25,7 +27,7 @@ class D:
         return n.outputs[out]
     def f(s, op, *a): return s('ShaderNodeMath', operation=op, ins=dict(enumerate(a)))
     def mix(s, f, a, b, t='MIX'): return s('ShaderNodeMix', 2, data_type='RGBA', blend_type=t, ins={0: f, 6: a, 7: b})
-def kumas(ad, renk, ruf, tuy=0., isik=.3, isikr=(.98, .95, .90, 1), ao=.62, aom=.030):
+def kumas(ad, renk, ruf, tuy=0., isik=.3, isikr=(.86, .94, 1., 1), ao=.62, aom=.030):
     """Kumaş: dikiş ve kat diplerini koyultan gölge, arkadan vuran ışığı geçiren ince yüzey."""
     d = D(ad); uv = d('ShaderNodeUVMap', from_instancer=False); s = d.N.new('ShaderNodeSeparateXYZ'); d.L.new(uv, s.inputs[0]); d.u, d.v, d.uv = s.outputs[0], s.outputs[1], uv
     g = d('ShaderNodeAmbientOcclusion', 1, samples=6, ins={'Distance': aom}); g = d('ShaderNodeMapRange', ins={0: g, 1: 0., 2: 1., 3: ao, 4: 1.}); d.renk = renk
@@ -66,7 +68,7 @@ isik('on', 'AREA', float(os.environ.get('ON', 110)), (.88, .94, 1), (1.6, -7.5, 
 cd = bpy.data.cameras.new('k'); cd.lens = 45; cd.sensor_width = 36; ca = bpy.data.objects.new('k', cd); sc.collection.objects.link(ca); ca.location = (0, -8, .10 - 1.66667 / 2); ca.rotation_euler = (math.pi / 2, 0, 0); sc.camera = ca
 R = sc.render; R.engine = 'CYCLES'; R.resolution_x, R.resolution_y, R.resolution_percentage = W, round(W * 1.66667 / 6.4), 100; R.film_transparent = True; R.image_settings.file_format = 'PNG'; R.image_settings.color_mode = 'RGBA'; R.image_settings.color_depth = '8'; R.filepath = OUT
 c = sc.cycles; c.samples = SPP; c.use_adaptive_sampling = True; c.adaptive_threshold = .012; c.use_denoising = True; c.denoiser = 'OPENIMAGEDENOISE'; c.max_bounces = 7; c.diffuse_bounces = 4; c.transmission_bounces = 5; c.sample_clamp_indirect = 6; c.filter_width = 1.2
-v = sc.view_settings; v.view_transform = 'Khronos PBR Neutral'; v.look = 'None'; v.exposure = float(os.environ.get('POZ', .06))
+v = sc.view_settings; v.view_transform = 'Khronos PBR Neutral'; v.look = 'None'; v.exposure = float(os.environ.get('POZ', .12))
 if '--' in sys.argv:
     p = bpy.context.preferences.addons['cycles'].preferences
     for tur in ('OPTIX', 'CUDA'):
