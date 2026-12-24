@@ -1,15 +1,16 @@
 # Akicilik olcumu: gecici profille Chrome acar, sayfayi olcer, sonucu JSON yazar, actigi Chrome'u kapatir.
+# Once bilgisayarin $Bos saniye kullanilmadan durmasini bekler (en cok $BekleDk dakika).
 # olc.ps1 -Sayfa <index.html yolu> -Betik <olc.js yolu> -Cikti <sonuc.json yolu>
-param([string]$Sayfa, [string]$Betik, [string]$Cikti)
+param([string]$Sayfa, [string]$Betik, [string]$Cikti, [int]$Bos = 180, [int]$BekleDk = 120)
 $ErrorActionPreference = 'Stop'
 Add-Type @'
 using System; using System.Runtime.InteropServices;
 public static class Bosta { [StructLayout(LayoutKind.Sequential)] struct L { public uint b; public uint t; } [DllImport("user32.dll")] static extern bool GetLastInputInfo(ref L l);
 public static double Saniye() { L l = new L(); l.b = 8; GetLastInputInfo(ref l); return unchecked((uint)Environment.TickCount - l.t) / 1000.0; } }
 '@
+$son = (Get-Date).AddMinutes($BekleDk); while (([Bosta]::Saniye() -lt $Bos -or (Get-Process LogonUI -ErrorAction SilentlyContinue)) -and (Get-Date) -lt $son) { Start-Sleep 5 }
 if (Get-Process LogonUI -ErrorAction SilentlyContinue) { 'KILITLI'; exit 2 }
-$n = 0; while ([Bosta]::Saniye() -lt 60 -and $n -lt 36) { Start-Sleep 5; $n++ }
-if ([Bosta]::Saniye() -lt 60) { 'KULLANIMDA'; exit 3 }
+if ([Bosta]::Saniye() -lt $Bos) { 'KULLANIMDA'; exit 3 }
 $chrome = @("$env:ProgramFiles\Google\Chrome\Application\chrome.exe", "${env:ProgramFiles(x86)}\Google\Chrome\Application\chrome.exe", "$env:LOCALAPPDATA\Google\Chrome\Application\chrome.exe") | Where-Object { Test-Path $_ } | Select-Object -First 1
 $prof = Join-Path $env:TEMP ('aspak-olcum-' + [guid]::NewGuid().ToString('N').Substring(0, 8)); $kapi = 9347; $adres = ([Uri]$Sayfa).AbsoluteUri
 $p = Start-Process $chrome -PassThru -ArgumentList @("--user-data-dir=`"$prof`"", "--remote-debugging-port=$kapi", '--no-first-run', '--no-default-browser-check', '--disable-sync', '--start-maximized', "`"$adres`"")
