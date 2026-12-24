@@ -9,6 +9,7 @@ Disallow: /film/y/1
 Disallow: /film/y/2
 Disallow: /film/y/3
 Disallow: /film/y/akis
+Disallow: /film/y/mini
 Disallow: /film/t/0
 Disallow: /film/t/1
 Disallow: /film/t/2
